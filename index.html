@@ -1876,6 +1876,17 @@ function resetMedPage(page) {
   sections.forEach(function(s){ s.classList.remove('act'); });
   if(sections.length) sections[0].classList.add('act');
 }
+
+// Open a med subpage with a specific tab selected, scrolled to the tab bar
+function showMedTab(page, sectionId) {
+  showPage(page);
+  var pageEl = document.getElementById('page-' + page);
+  var tab = pageEl && pageEl.querySelector('.med-cat-tab[onclick*="\'' + sectionId + '\'"]');
+  if(!tab) return;
+  medTabClick(tab, sectionId);
+  var wrap = tab.closest('.med-tab-bar-wrap') || tab;
+  window.scrollTo({ top: wrap.getBoundingClientRect().top + window.scrollY - 137, behavior: 'smooth' });
+}
 </script>
 </head>
 <body>
@@ -3739,49 +3750,49 @@ function resetMedPage(page) {
       <p class="med-clinical-intro">Looking for a specific procedure or application? Browse directly by clinical area.</p>
       <div class="med-card-grid">
 
-        <div class="med-card" onclick="showPage('med-pain')">
+        <div class="med-card" onclick="showMedTab('med-pain','rf-pain-management')">
           <div class="med-card-img" style="background-image:url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600&q=80')"></div>
           <h3>RF Pain Management</h3>
           <p>Precision RF ablation for facet joint, sacroiliac and nerve pain.</p>
           <div class="med-card-cta">Learn More</div>
         </div>
 
-        <div class="med-card" onclick="showPage('med-pain')">
+        <div class="med-card" onclick="showMedTab('med-pain','spinal-pain-interventions')">
           <div class="med-card-img" style="background-image:url('https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=600&q=80')"></div>
           <h3>Spinal Pain Interventions</h3>
           <p>Steerable epidural and neurolysis systems for chronic back pain.</p>
           <div class="med-card-cta">Learn More</div>
         </div>
 
-        <div class="med-card" onclick="showPage('med-pain')">
+        <div class="med-card" onclick="showMedTab('med-pain','neuromodulation')">
           <div class="med-card-img" style="background-image:url('https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&q=80')"></div>
           <h3>Neuromodulation</h3>
           <p>Non-invasive vagus nerve stimulation for cluster headache and migraine.</p>
           <div class="med-card-cta">Learn More</div>
         </div>
 
-        <div class="med-card" onclick="showPage('med-pain')">
+        <div class="med-card" onclick="showMedTab('med-pain','nir-phototherapy')">
           <div class="med-card-img" style="background-image:url('https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=600&q=80')"></div>
           <h3>Near-Infrared Phototherapy</h3>
           <p>High-power infrared therapy for pain, rehabilitation and dermatology.</p>
           <div class="med-card-cta">Learn More</div>
         </div>
 
-        <div class="med-card" onclick="showPage('med-tumour')">
+        <div class="med-card" onclick="showMedTab('med-tumour','rf-ablation-cambridge')">
           <div class="med-card-img" style="background-image:url('https://images.unsplash.com/photo-1559757175-5700dde675bc?w=600&q=80')"></div>
           <h3>Thermal Ablation</h3>
           <p>RF and microwave ablation for tumour, thyroid and fibroid procedures.</p>
           <div class="med-card-cta">Learn More</div>
         </div>
 
-        <div class="med-card" onclick="showPage('med-radiation')">
+        <div class="med-card" onclick="showMedTab('med-radiation','radiation-protection-kiran')">
           <div class="med-card-img" style="background-image:url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=80')"></div>
           <h3>Radiation Protection</h3>
           <p>Lead-free protection apparel and accessories for imaging teams.</p>
           <div class="med-card-cta">Learn More</div>
         </div>
 
-        <div class="med-card" onclick="showPage('med-surgical')">
+        <div class="med-card" onclick="showMedTab('med-surgical','osteopal-bone-cement')">
           <div class="med-card-img" style="background-image:url('https://images.unsplash.com/photo-1516841273335-e39b37888115?w=600&q=80')"></div>
           <h3>Bone &amp; Spinal Augmentation</h3>
           <p>Radiopaque bone cement for vertebroplasty and kyphoplasty.</p>
