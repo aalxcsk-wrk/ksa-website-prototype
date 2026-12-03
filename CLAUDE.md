@@ -2,7 +2,38 @@
 
 Internal visual prototype of the Kromax South Asia (KSA) website. Read this first, then `.impeccable.md` for the design system.
 
-Last updated: 2026-12-03, at commit `fc5f491` (pushed and live).
+Last updated: 2026-12-03, after commit `ab51b59` (pushed and live). The project is now handed to a developer: the remaining work is content, photography, verification and audits (see "Pending / open").
+
+## Session log: 2026-12-03
+
+- **Images:** all Unsplash hotlinks were stored locally in `images/unsplash/`.
+- **Pages built:** Fab (v1), Gas (v1 to v5) and Parts (v3 to v4), so no Semiconductor stubs remain.
+  - The Gas materials section ended up as Tab 5.
+  - Parts names the AdvanTorr and NanoPure series.
+- **Landing page:** the keyword cards deep-link to the Fab and Gas tabs, and all "Coming Soon" and "Soon" labels are removed.
+- **Images:** the Parts hero and the landing Parts card now show stainless piping and valves, replacing a pills photo. The Advanced Packaging card now shows a circuit board.
+- **Layout:** removed narrow `max-width` caps so tab intros and band text span the full width on Fab, Gas and Parts.
+- **Energy, Intelligent Solar tab:** added a 16:9 video placeholder before the site-assessment CTA. The old upper video slot became a photo placeholder.
+- **Forms:** the gated modal gained the enquiry and consult modes, and the Parts enquiry modal was added.
+
+## CTA button inventory (for consolidation)
+
+There are 12 classed button styles plus about 32 one-off inline-styled buttons. By role:
+
+| Role | Classes (count) |
+|---|---|
+| Primary action (yellow pill) | `.btn-primary` (58), `.nav-cta` (1, "Get in Touch" in the nav), `.form-btn` (1, contact form) |
+| Secondary / outline | `.btn-outline-white` (19, dark backgrounds), `.btn-outline` (3, white text, so it needs an override on light backgrounds) |
+| Small "Enquire" in lists and accordions | `.med-acc-enquire` (79), `.med-prod-enquire` (39), `.ph-module-enquire` (11) |
+| Download brochure | `.semi-res-btn` (9) |
+| Page-specific variants | `.med-sol-btn` (5, links), `.ph-sub-hero-btn` (5), `.ph-content-cta` (3) |
+| Inline-styled, no class | Modal submits (Get Access, Send Enquiry, Checkout, Place Order), shop Add to Cart (6), Download PDF (4), Register / Watch Recording, Subscribe, Contact Sales and others |
+
+Recommendation for the developer: reduce these to 4 components, all with the same states (hover, focus, disabled):
+- Primary
+- Secondary (one outline style with light and dark variants)
+- Small or inline Enquire
+- Text link
 
 ## What this is
 
