@@ -1831,6 +1831,8 @@
   .semi-seq-num { width:26px; height:26px; border-radius:50%; background:var(--kblue); color:var(--white); font-family:'Montserrat',sans-serif; font-weight:800; font-size:12px; display:flex; align-items:center; justify-content:center; margin-bottom:10px; }
   .semi-seq-frame h4 { font-family:'Montserrat',sans-serif; font-size:13px; font-weight:800; color:var(--dark-navy); margin-bottom:4px; }
   .semi-seq-frame p { font-size:12.5px; color:var(--gray); line-height:1.6; margin:0; }
+  .semi-scope-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .semi-scope-grid .med-adv-card h3 { font-size:15px; }
   .semi-materials-band { background:var(--kblue-50); border-top:1px solid var(--kblue-light); border-bottom:1px solid var(--kblue-light); padding:40px 56px; }
   .semi-materials-band .section-inner { display:flex; align-items:center; justify-content:space-between; gap:28px; }
   .semi-materials-band h3 { font-family:'Montserrat',sans-serif; font-size:17px; font-weight:800; color:var(--dark-navy); margin-bottom:6px; }
@@ -1862,6 +1864,7 @@
   }
   @media (max-width:768px) {
     .semi-seq { grid-template-columns:1fr; }
+    .semi-scope-grid { grid-template-columns:1fr; }
     .semi-materials-band { padding:32px 24px; }
     .semi-materials-band .section-inner { flex-direction:column; align-items:flex-start; }
     .semi-also-cards.five { grid-template-columns:1fr; }
@@ -3811,7 +3814,7 @@ function showMedTab(page, sectionId) {
       <div class="breadcrumb" onclick="showPage('semi')">&#8592; Semiconductor &amp; Industrial Solutions</div>
       <div style="font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.55);font-family:'Syne',sans-serif;margin-bottom:14px">Gas, Chemical &amp; Wet Process Solutions</div>
       <h1 style="font-family:'Montserrat',sans-serif;font-size:clamp(26px,3.6vw,50px);font-weight:800;color:var(--white);line-height:1.1;letter-spacing:-0.025em;margin-bottom:18px;max-width:760px">Measure, Deliver and Treat the Gases and Chemicals in Your Process.</h1>
-      <p style="color:rgba(255,255,255,0.75);font-size:15.5px;line-height:1.85;max-width:640px;margin-bottom:26px">Kromax South Asia supplies and supports gas, chemical and wet process systems for semiconductor and electronics manufacturing in Singapore and Malaysia. The range covers real-time concentration analysis for wet baths, specialty gas equipment, exhaust gas scrubbers and vacuum line protection. Our engineers work with your process, facilities and EHS teams to specify each system from your chemistry, gas list and site safety standard.</p>
+      <p style="color:rgba(255,255,255,0.75);font-size:15.5px;line-height:1.85;max-width:640px;margin-bottom:26px">Kromax South Asia supplies and supports gas, chemical and wet process systems for semiconductor and electronics manufacturing in Singapore and Malaysia. The range covers real-time concentration analysis for wet baths, specialty gas equipment, exhaust gas scrubbers, vacuum line protection, and specialty gases and process chemicals. Our engineers work with your process, facilities and EHS teams to specify each system from your chemistry, gas list and site safety standard.</p>
       <button class="btn-primary" onclick="document.querySelector('#page-semi-gas .med-tab-bar-wrap').scrollIntoView({behavior:'smooth'})">Explore Our Solutions &#8595;</button>
     </div>
   </div>
@@ -3850,6 +3853,7 @@ function showMedTab(page, sectionId) {
         <div class="med-cat-tab" onclick="medTabClick(this,'tab-gas')">Specialty Gas Equipment</div>
         <div class="med-cat-tab" onclick="medTabClick(this,'tab-scrubbers')">Industrial Scrubbers &amp; Abatement</div>
         <div class="med-cat-tab" onclick="medTabClick(this,'tab-vacuum')">Vacuum Line Protection</div>
+        <div class="med-cat-tab" onclick="medTabClick(this,'tab-supply')">Specialty Gases &amp; Process Chemicals</div>
       </div>
     </div>
   </div>
@@ -4035,14 +4039,37 @@ function showMedTab(page, sectionId) {
     </div>
   </div>
 
-  <!-- PROCESS MATERIALS ON REQUEST (band, not a tab) -->
-  <div class="semi-materials-band" id="materials">
+  <!-- TAB 5: SPECIALTY GASES & PROCESS CHEMICALS (short tab: no stats, hero image, gallery, video or accordion) -->
+  <div class="med-product-section" id="tab-supply">
     <div class="section-inner">
-      <div>
-        <h3>Process Materials on Request</h3>
-        <p>Kromax South Asia also supplies selected electronic specialty gases and formulated wet chemicals. The gases serve processes such as low-k and barrier layer deposition, silicon epitaxy, and plasma etch of compound semiconductors and carbon hard masks, and our photoresist stripper removes both positive and negative resists. Each material comes with a current safety data sheet, GHS labelling and transport classification. Send us the product, grade and quantity, and we will confirm availability and supply arrangements.</p>
+    <h2 class="semi-tab-h2">Specialty Gases &amp; Process Chemicals</h2>
+    <p class="semi-tab-intro">We supply process materials as well as equipment: specialty gases and silicon precursors for deposition and etch, and photoresist strippers for wafer and LED processing. Each material comes from an established manufacturer and is delivered with current safety and technical documentation.</p>
+    <div class="med-highlight-grid">
+      <div class="med-highlight-item">
+        <h4>Documentation Delivered With Every Material</h4>
+        <p>Every gas and chemical is supplied with a current safety data sheet, GHS labelling and transport classification, so your EHS team can complete its review before the first delivery. Technical data sheets are available on request.</p>
       </div>
-      <button class="btn-outline" onclick="showGatedForm('Ask About a Material','enquiry')">Ask About a Material</button>
+      <div class="med-highlight-item">
+        <h4>One Stripper for Positive and Negative Photoresist</h4>
+        <p>Our organic photoresist stripper removes both positive and negative resists and contains no phenol and no chlorinated solvents. In partner tests, etch rates on aluminium, copper, nickel and TiW were below the detection limit of 1&nbsp;&Aring;/min*, so it suits use over exposed metal layers, subject to evaluation on your film stack.</p>
+      </div>
+    </div>
+    <div class="semi-scope-grid">
+      <div class="med-adv-card">
+        <h3>Specialty Gases and Precursors</h3>
+        <p>For low-k and barrier layer deposition, silicon epitaxy, and plasma etch of compound semiconductors and carbon hard masks, supplied in cylinders with full hazard and transport documentation.</p>
+      </div>
+      <div class="med-adv-card">
+        <h3>Photoresist Strippers</h3>
+        <p>Organic strippers for positive and negative photoresist in IC and LED manufacturing, supplied ready to use with no dilution required.</p>
+      </div>
+    </div>
+    <p class="semi-stat-fine" style="text-align:left;margin-top:10px">*Partner laboratory data. Test conditions are provided with the technical data sheet.</p>
+    <p class="semi-tab-capability">Our process chemicals come from a manufacturer with over 35 years of experience in electronic chemical formulation, with development, production and testing in-house under ISO 9001, ISO 14001 and ISO 45001 systems. One local contact supports documentation, evaluation and repeat supply for gases and chemicals alike.</p>
+    <div class="semi-inline-cta">
+      <div><h3>Need a Specific Gas or Chemical?</h3><p>Tell us which gas or chemical you are evaluating and your expected volume. We will send the safety data sheet and technical data, and advise on supply arrangements.</p></div>
+      <div style="flex-shrink:0"><button class="btn-primary" onclick="showGatedForm('Request Documentation','enquiry')">Request Documentation</button></div>
+    </div>
     </div>
   </div>
 
