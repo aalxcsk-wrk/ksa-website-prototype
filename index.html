@@ -2019,7 +2019,7 @@ function showMedTab(page, sectionId) {
               <div class="mega-sub-item" onclick="showPage('semi-energy')">Energy Management &amp; Sustainability</div>
               <div class="mega-sub-item" onclick="showPage('semi-predictive')">Predictive Equipment Health &amp; Monitoring</div>
               <div class="mega-sub-item" onclick="showPage('semi-heating')">Industrial Heating Solutions</div>
-              <div class="mega-sub-item" onclick="showPage('semi-fab')">Fabrication &amp; Inspection Equipment<span class="mega-cs-badge">Soon</span></div>
+              <div class="mega-sub-item" onclick="showPage('semi-fab')">Fabrication &amp; Inspection Equipment</div>
               <div class="mega-sub-item" onclick="showPage('semi-gas')">Gas, Chemical &amp; Wet Process Solutions</div>
               <div class="mega-sub-item" onclick="showPage('semi-parts')">Parts, Maintenance &amp; Consumables</div>
             </div>
@@ -2635,7 +2635,6 @@ function showMedTab(page, sectionId) {
           <div class="semi-sol-link">Learn More &#8594;</div>
         </div>
         <div class="semi-sol-card" style="background-image:url('images/unsplash/photo-1518770660439-4636190af475-w600.jpg')" onclick="showPage('semi-fab')">
-          <span class="semi-cs-badge">Coming Soon</span>
           <h3>Fabrication &amp; Inspection Equipment</h3>
           <p>Wafer inspection, horizontal furnace systems, bonding and de-bonding, and high-precision capillary printing for front-end and advanced packaging processes.</p>
           <div class="semi-sol-link">Learn More &#8594;</div>
@@ -2693,7 +2692,7 @@ function showMedTab(page, sectionId) {
             <div class="semi-kw-link">Learn More &#8594;</div>
           </div>
         </div>
-        <div class="semi-kw-card" onclick="showPage('semi-fab')">
+        <div class="semi-kw-card" onclick="showMedTab('semi-fab','tab-inspection')">
           <div class="semi-kw-img" style="background-image:url('images/unsplash/photo-1518770660439-4636190af475-w400.jpg')"></div>
           <div class="semi-kw-body">
             <h4>Wafer Inspection &amp; Defect Detection</h4>
@@ -2701,7 +2700,7 @@ function showMedTab(page, sectionId) {
             <div class="semi-kw-link">Learn More &#8594;</div>
           </div>
         </div>
-        <div class="semi-kw-card" onclick="showPage('semi-fab')">
+        <div class="semi-kw-card" onclick="showMedTab('semi-fab','tab-bonding')">
           <div class="semi-kw-img" style="background-image:url('images/unsplash/photo-1585435557343-3b092031a831-w400.jpg')"></div>
           <div class="semi-kw-body">
             <h4>Advanced Packaging &amp; Bonding</h4>
@@ -2709,7 +2708,7 @@ function showMedTab(page, sectionId) {
             <div class="semi-kw-link">Learn More &#8594;</div>
           </div>
         </div>
-        <div class="semi-kw-card" onclick="showPage('semi-gas')">
+        <div class="semi-kw-card" onclick="showMedTab('semi-gas','tab-scrubbers')">
           <div class="semi-kw-img" style="background-image:url('images/unsplash/photo-1569428034239-f9565e32e224-w400.jpg')"></div>
           <div class="semi-kw-body">
             <h4>Gas Safety &amp; Scrubber Systems</h4>
@@ -2717,7 +2716,7 @@ function showMedTab(page, sectionId) {
             <div class="semi-kw-link">Learn More &#8594;</div>
           </div>
         </div>
-        <div class="semi-kw-card" onclick="showPage('semi-gas')">
+        <div class="semi-kw-card" onclick="showMedTab('semi-gas','tab-analysis')">
           <div class="semi-kw-img" style="background-image:url('images/unsplash/photo-1532187863486-abf9dbad1b69-w400.jpg')"></div>
           <div class="semi-kw-body">
             <h4>Wet Process Chemical Analysis</h4>
@@ -3558,27 +3557,218 @@ function showMedTab(page, sectionId) {
   </footer>
 </div>
 
-<!-- ════════════════ FABRICATION & INSPECTION (STUB) -->
+<!-- ════════════════ FABRICATION & INSPECTION -->
 <div id="page-semi-fab" class="page">
-  <div class="med-sub-hero" style="background:linear-gradient(135deg,var(--dark-navy) 0%,#112065 100%)">
-    <div class="med-sub-hero-overlay" style="background:none"></div>
+  <div class="med-sub-hero" style="background:url('images/unsplash/photo-1518770660439-4636190af475-w1400.jpg') center/cover no-repeat">
+    <div class="med-sub-hero-overlay"></div>
     <div class="med-sub-hero-content">
       <div class="breadcrumb" onclick="showPage('semi')">&#8592; Semiconductor &amp; Industrial Solutions</div>
+      <div style="font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.55);font-family:'Syne',sans-serif;margin-bottom:14px">Fabrication &amp; Inspection Equipment</div>
+      <h1 style="font-family:'Montserrat',sans-serif;font-size:clamp(26px,3.6vw,50px);font-weight:800;color:var(--white);line-height:1.1;letter-spacing:-0.025em;margin-bottom:18px;max-width:760px">Precision at Every Stage of the Wafer.</h1>
+      <p style="color:rgba(255,255,255,0.75);font-size:15.5px;line-height:1.85;max-width:640px;margin-bottom:26px">From incoming wafer qualification through front-end process control to advanced packaging inspection and bonding &mdash; the critical steps that determine yield happen before a chip ever reaches test. Kromax South Asia brings together wafer surface inspection, patterned defect detection, bump measurement and wafer bonding and de-bonding systems purpose-built for semiconductor fabs, OSATs and research facilities across Southeast Asia. Configured and supported by our engineering team, from day one.</p>
+      <button class="btn-primary" onclick="document.querySelector('#page-semi-fab .med-tab-bar-wrap').scrollIntoView({behavior:'smooth'})">Explore Our Solutions &#8595;</button>
     </div>
   </div>
-  <div class="semi-stub">
-    <div style="font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--kblue);font-family:'Montserrat',sans-serif;margin-bottom:14px">Coming Soon</div>
-    <h1 class="sec-title" style="font-size:clamp(22px,2.6vw,36px);margin-bottom:12px">Fabrication &amp; Inspection Equipment</h1>
-    <p style="font-size:15px;color:var(--gray);line-height:1.85;max-width:560px;margin-bottom:24px">Front-end wafer fabrication and advanced packaging equipment for semiconductor fabs across Singapore and Malaysia. Speak to our team for specifications, compatibility and availability.</p>
-    <div class="semi-stub-list">
-      <div class="semi-stub-list-item"><h4>Wafer Surface Inspection Systems</h4><p>Optical defect detection for particle, scratch and pattern faults in front-end wafer processes</p></div>
-      <div class="semi-stub-list-item"><h4>Horizontal Diffusion Furnace Systems</h4><p>Batch thermal processing for oxidation, annealing and diffusion</p></div>
-      <div class="semi-stub-list-item"><h4>Wafer Bonding &amp; De-Bonding Equipment</h4><p>Temporary bonding systems for advanced packaging and 3DIC integration</p></div>
-      <div class="semi-stub-list-item"><h4>High-Precision Capillary Printing</h4><p>Direct-write deposition for interconnect and advanced packaging applications</p></div>
+  <div class="med-adv-section section">
+    <div class="section-inner">
+      <div class="sec-label">Key Advantages</div>
+      <h2 class="sec-title">Why Fabrication &amp; Inspection Equipment?</h2>
+      <div class="med-adv-grid" style="margin-top:28px">
+        <div class="med-adv-card">
+          <div class="med-adv-icon">1</div>
+          <h3>Detection That Keeps Pace With Your Process</h3>
+          <p>Yield loss at mature nodes is rarely a process problem alone. The right inspection system finds particles, defects and bump anomalies early enough to act &mdash; before they compound across thousands of wafers or packaging substrates.</p>
+        </div>
+        <div class="med-adv-card">
+          <div class="med-adv-icon">2</div>
+          <h3>From Bare Wafer to Advanced Package &mdash; One Partner</h3>
+          <p>Whether you are qualifying incoming wafers, monitoring front-end process control or inspecting micro-bumps for advanced packaging, our portfolio covers the full inspection arc &mdash; configured and commissioned for your specific equipment and node requirements.</p>
+        </div>
+        <div class="med-adv-card">
+          <div class="med-adv-icon">3</div>
+          <h3>Bonding Precision That Protects Your Thinnest Wafers</h3>
+          <p>Ultra-thin device wafers at 50&micro;m and below demand bonding and de-bonding systems built for that tolerance. Alignment accuracy down to &plusmn;2&micro;m and post-bond flatness within 4&micro;m mean your yield is protected at every transfer step.</p>
+        </div>
+        <div class="med-adv-card">
+          <div class="med-adv-icon">4</div>
+          <h3>Engineered for the Node You Are Running Today</h3>
+          <p>Not every fab needs leading-edge sub-10nm tooling. Our inspection and bonding systems are purpose-built for the cost and node profile of real production lines &mdash; from compound semiconductor and MEMS fabs to OSATs and research institutes.</p>
+        </div>
+      </div>
     </div>
-    <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
-      <button class="btn-primary" onclick="showGatedForm('Fabrication &amp; Inspection Equipment &mdash; Product Enquiry')">Enquire About This Portfolio &#8594;</button>
-      <button class="btn-outline" onclick="showPage('semi')">&#8592; Back to Semiconductor &amp; Industrial</button>
+  </div>
+  <div class="med-tab-bar-wrap">
+    <div class="med-cat-tab-bar">
+      <div class="med-tab-inner">
+        <div class="med-cat-tab act" onclick="medTabClick(this,'tab-inspection')">Wafer &amp; Package Inspection</div>
+        <div class="med-cat-tab" onclick="medTabClick(this,'tab-furnace')">Horizontal Furnace Systems</div>
+        <div class="med-cat-tab" onclick="medTabClick(this,'tab-bonding')">Wafer Bonding &amp; De-Bonding</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 1: WAFER & PACKAGE INSPECTION -->
+  <div class="med-product-section act" id="tab-inspection">
+    <div class="section-inner">
+    <div class="semi-img-ph" style="height:220px;margin-bottom:24px">[ Wafer Inspection System in Cleanroom ]</div>
+    <h2 class="semi-tab-h2">Wafer &amp; Package Inspection</h2>
+    <p class="semi-tab-intro">Takano&rsquo;s inspection systems cover the full semiconductor inspection arc &mdash; from incoming bare wafer qualification and front-end patterned defect detection through to bump height measurement and micro-bump inspection for advanced packaging. Each system is purpose-built for its process stage, with over 1,100 tools installed worldwide across fabs, OSATs and research institutes.</p>
+    <div class="med-highlight-grid">
+      <div class="med-highlight-item">
+        <h4>One Platform. Every Inspection Stage.</h4>
+        <p>From 48nm particle detection on bare silicon to full-panel bump inspection in 120 seconds &mdash; Takano&rsquo;s inspection portfolio is designed to cover every critical quality gate without requiring separate tooling from separate vendors for each process step.</p>
+      </div>
+      <div class="med-highlight-item">
+        <h4>Detection Where Grayscale Falls Short.</h4>
+        <p>Color and monochrome hybrid inspection on the Vi Series detects stains, discoloration and film anomalies that conventional grayscale systems miss entirely &mdash; capturing defects at the process step where they occur, not at final test where they cost the most.</p>
+      </div>
+    </div>
+    <div class="semi-stat-strip">
+      <div class="semi-stat-grid">
+        <div><div class="semi-stat-num">48nm</div><div class="semi-stat-desc">Minimum particle detection sensitivity (WM-10R, bare silicon wafer)</div></div>
+        <div><div class="semi-stat-num">1,100+</div><div class="semi-stat-desc">Takano inspection tools installed worldwide across WM, Vi and ALTAX series</div></div>
+        <div><div class="semi-stat-num">120s*</div><div class="semi-stat-desc">Full 650&times;650mm substrate inspection time, ALTAX-FS6</div></div>
+        <div><div class="semi-stat-num">10&micro;m</div><div class="semi-stat-desc">Minimum bump diameter measurable, ALTAX-300EX micro-bump system</div></div>
+      </div>
+      <p class="semi-stat-fine">*Full-surface inspection time per board, ALTAX-FS6. Takano Co., Ltd. specification data.</p>
+    </div>
+    <div class="semi-img-ph" style="height:180px;margin-bottom:24px">[ Takano &mdash; Product Video (click to play) ]</div>
+    <p class="semi-tab-capability">Backed by over 80 years of precision measurement engineering, these inspection systems are deployed across semiconductor fabrication facilities, OSAT packaging lines, flat panel display manufacturers and research institutes throughout Asia Pacific. Each system ships new &mdash; not refurbished &mdash; with full parts availability, long-term software development commitment, NIST-traceable calibration wafer supply and SECS/GEM300 compatibility across the full range.</p>
+    <div class="semi-gallery">
+      <div class="semi-gallery-img">[ WM System in Cleanroom ]</div>
+      <div class="semi-gallery-img">[ Vi System with Wafer Loaded ]</div>
+      <div class="semi-gallery-img">[ ALTAX System in Operation ]</div>
+    </div>
+    <div class="semi-acc-single" style="margin-top:24px">
+      <div class="med-acc-item">
+        <button class="med-acc-trigger" onclick="toggleMedAcc(this)">WM Series &mdash; Unpatterned Wafer Surface Inspection <span class="med-acc-arrow">&#9662;</span></button>
+        <div class="med-acc-body"><p class="semi-acc-p">Designed for bare and filmed wafer inspection at incoming qualification and process monitoring stages. The WM Series uses a fixed violet laser diode at 405nm &mdash; the laser never moves during scanning, giving stable, repeatable measurements with fewer moving parts and minimum downtime. Handles 2-inch through 12-inch wafers across the WM-7SR and WM-10R models with minimal reconfiguration between sizes &mdash; switching wafer formats takes minutes, not machine downtime. Sensitivity down to 48nm on bare silicon. NIST-traceable PSL calibration wafers supplied in-house for any wafer size. Compatible with open cassette and FOUP handling. Accessible remotely from any device &mdash; no additional software required.</p></div>
+      </div>
+      <div class="med-acc-item">
+        <button class="med-acc-trigger" onclick="toggleMedAcc(this)">Vi Series &mdash; Patterned Wafer Defect Inspection <span class="med-acc-arrow">&#9662;</span></button>
+        <div class="med-acc-body"><p class="semi-acc-p">Fully automated macro inspection for patterned wafers across front-end and back-end processes &mdash; detecting scratches, chipping, cracks, foreign material, film defects, film peeling, bump defects and open/short conditions across process nodes from 350nm to 28nm. Color and monochrome hybrid inspection captures discoloration, stains and film unevenness that grayscale systems miss, without sacrificing throughput. Inner crack inspection via transmitted lighting eliminates the need for separate 3D setups. Handles silicon, glass, tape frame, grip ring and Taiko wafers. AI auto defect classification and AutoRecipe reduce engineer setup time across diverse wafer types. SECS/GEM300 compatible. Over 300 tools installed worldwide, primarily across CMOS image sensor, power device and MEMS applications.</p></div>
+      </div>
+      <div class="med-acc-item">
+        <button class="med-acc-trigger" onclick="toggleMedAcc(this)">ALTAX Series &mdash; Bump &amp; Advanced Packaging Inspection <span class="med-acc-arrow">&#9662;</span></button>
+        <div class="med-acc-body"><p class="semi-acc-p">Purpose-built for bump height, diameter, coplanarity, missing bump and bridge defect inspection across packaging substrates and wafer-level advanced packaging. The ALTAX-FS Series inspects full 650&times;650mm FC-BGA and glass-core substrates in 120 seconds* &mdash; one of the fastest in the industry for packaging substrate throughput. The ALTAX-300EX handles wafer-level micro-bump inspection down to 10&micro;m diameter at 20&micro;m pitch, with simultaneous 2D and 3D measurement using proprietary optical sectioning and time delay scanning. GEM300 host communication. Installed base includes FC-BGA manufacturing facilities in Malaysia and Singapore. Capable of post-fill TSV and TGV via inspection for 2.5D packaging applications.</p>
+        <p class="parts-fine">*Full-surface inspection time per board, ALTAX-FS6. Takano Co., Ltd. specification data.</p></div>
+      </div>
+    </div>
+    <div class="semi-inline-cta">
+      <div><h3>See How These Systems Perform in Your Inspection Environment</h3><p>We have documented Takano inspection system deployments across semiconductor fabs and advanced packaging facilities in the region. Download a case study relevant to your process stage or application.</p></div>
+      <div style="flex-shrink:0"><button class="btn-primary" onclick="showGatedForm('Takano Wafer &amp; Package Inspection Case Study')">Download Case Study</button></div>
+    </div>
+    </div>
+  </div>
+
+  <!-- TAB 2: HORIZONTAL FURNACE SYSTEMS -->
+  <div class="med-product-section" id="tab-furnace">
+    <div class="section-inner">
+    <div class="semi-img-ph" style="height:220px;margin-bottom:24px">[ Horizontal Furnace Tubes in Cleanroom ]</div>
+    <h2 class="semi-tab-h2">Horizontal Furnace Systems</h2>
+    <p class="semi-tab-intro">Engineered for fabs and research facilities that need process flexibility without sacrificing cleanroom space or thermal stability, the TS Series V runs up to four independent process chambers simultaneously &mdash; diffusion, LPCVD, PECVD and ALD &mdash; on a single modular platform built to evolve with your process roadmap.</p>
+    <div class="med-highlight-grid">
+      <div class="med-highlight-item">
+        <h4>Four Processes. One Tool. No Changeover.</h4>
+        <p>Each tube runs independently &mdash; different recipes, different processes, simultaneously. Fabs eliminate idle tool time between process steps and consolidate diffusion, LPCVD, PECVD and ALD into a single cleanroom footprint without compromising process isolation between chambers.</p>
+      </div>
+      <div class="med-highlight-item">
+        <h4>Temperature Stability You Can Build a Process Around.</h4>
+        <p>A proprietary Digital Temperature Controller delivers temperature stability up to 1350&deg;C with flat zones up to 1250mm &mdash; each tube independently controlled for optimum uniformity. Process stability and yield are maintained consistently across long production runs, not just at qualification.</p>
+      </div>
+    </div>
+    <div class="semi-stat-strip">
+      <div class="semi-stat-grid">
+        <div><div class="semi-stat-num">Up to 4</div><div class="semi-stat-desc">Independent process chambers running simultaneously on one platform</div></div>
+        <div><div class="semi-stat-num">1350&deg;C</div><div class="semi-stat-desc">Maximum process temperature, proprietary Digital Temperature Controller</div></div>
+        <div><div class="semi-stat-num">500+</div><div class="semi-stat-desc">Wafer transfer systems installed worldwide</div></div>
+        <div><div class="semi-stat-num">50+ years</div><div class="semi-stat-desc">Thermal process engineering expertise, direct on-site support</div></div>
+      </div>
+      <p class="semi-stat-fine">Results may vary based on process configuration, chamber setup and operational factors.</p>
+    </div>
+    <div class="semi-img-ph" style="height:180px;margin-bottom:24px">[ Horizontal Furnace &mdash; Product Video (click to play) ]</div>
+    <p class="semi-tab-capability">Backed by over 50 years of thermal process engineering, these horizontal furnace systems support wafer sizes from 100mm through 300mm across semiconductor fabrication, MEMS, photonics and solar cell manufacturing &mdash; with a global installed base spanning R&amp;D institutes through high-volume production lines. Modular hardware and upgradeable software protect capital investment as process requirements evolve. Direct on-site support from process engineers is available throughout Southeast Asia.</p>
+    <div class="semi-gallery">
+      <div class="semi-gallery-img">[ Furnace Tubes Open ]</div>
+      <div class="semi-gallery-img">[ Wafer Loading in Progress ]</div>
+      <div class="semi-gallery-img">[ Cleanroom Installation ]</div>
+    </div>
+    <div class="semi-inline-cta">
+      <div><h3>Evaluate This Platform for Your Process Environment</h3><p>Our team works with your process engineers to assess chamber configuration, wafer handling requirements and integration needs before any commitment. Speak to us about a process consultation for your facility.</p></div>
+      <div style="flex-shrink:0"><button class="btn-primary" onclick="showGatedForm('Horizontal Furnace Systems Process Consultation','consult')">Request a Process Consultation</button></div>
+    </div>
+    </div>
+  </div>
+
+  <!-- TAB 3: WAFER BONDING & DE-BONDING (principal unnamed) -->
+  <div class="med-product-section" id="tab-bonding">
+    <div class="section-inner">
+    <div class="semi-img-ph" style="height:220px;margin-bottom:24px">[ Bonding Chamber in Cleanroom ]</div>
+    <h2 class="semi-tab-h2">Wafer Bonding &amp; De-Bonding</h2>
+    <p class="semi-tab-intro">Advanced packaging and compound semiconductor applications demand bonding precision that standard equipment was not built for. These systems cover the full bonding and de-bonding process &mdash; temporary, permanent and laser &mdash; across wafer sizes from 2-inch through 12-inch, configured for the tolerance requirements of your thinnest device wafers.</p>
+    <div class="med-highlight-grid">
+      <div class="med-highlight-item">
+        <h4>End-to-End Process Coverage. One Equipment Platform.</h4>
+        <p>Every bonding and de-bonding method in a single portfolio &mdash; thermal, laser, adhesive, fusion and anodic. Customers avoid the integration risk of sourcing each process step from a different supplier, and scale the same platform without requalification as applications evolve.</p>
+      </div>
+      <div class="med-highlight-item">
+        <h4>Precision Where the Yield Is Won or Lost.</h4>
+        <p>Alignment accuracy down to &plusmn;2&micro;m and post-bond flatness within 4&micro;m protect yield on the thinnest device wafers. At 50&micro;m device thickness, those tolerances are the difference between a good die and a scrapped lot.</p>
+      </div>
+    </div>
+    <div class="semi-stat-strip">
+      <div class="semi-stat-grid">
+        <div><div class="semi-stat-num">&plusmn;2&micro;m</div><div class="semi-stat-desc">Alignment accuracy, permanent bonding systems</div></div>
+        <div><div class="semi-stat-num">&le;4&micro;m</div><div class="semi-stat-desc">Post-bond total thickness variation (TTV), temporary bonding systems</div></div>
+        <div><div class="semi-stat-num">2&Prime; to 12&Prime;</div><div class="semi-stat-desc">Full wafer size coverage across temporary, permanent and laser de-bonding systems</div></div>
+        <div><div class="semi-stat-num">166*</div><div class="semi-stat-desc">Units shipped across temporary bonding, de-bonding and permanent bonding systems</div></div>
+      </div>
+      <p class="semi-stat-fine">*As of Q4 2025. Source: principal data. Results may vary based on process configuration and application.</p>
+    </div>
+    <p class="semi-tab-capability">Backed by a dedicated R&amp;D centre with Class 100 cleanroom capability, these bonding and de-bonding systems are qualified for silicon, GaN, GaAs and SiC across power devices, RF, MEMS, advanced packaging and memory applications. Configurable from semi-automatic to fully automatic with multi-chamber options for throughput-sensitive production lines &mdash; customers can enter at a lower investment point and scale the same platform without requalification as volume grows.</p>
+    <div class="semi-gallery">
+      <div class="semi-gallery-img">[ Bonding Chamber Interior ]</div>
+      <div class="semi-gallery-img">[ Wafer in Bonding Process ]</div>
+      <div class="semi-gallery-img">[ System in Cleanroom ]</div>
+    </div>
+    <div class="semi-inline-cta">
+      <div><h3>Discuss Your Bonding Process Requirements With Our Team</h3><p>Every bonding application has its own tolerance, material and throughput requirements. Our team can assess your process specifications and recommend the right system configuration &mdash; at no obligation.</p></div>
+      <div style="flex-shrink:0"><button class="btn-primary" onclick="showGatedForm('Wafer Bonding &amp; De-Bonding Process Consultation','consult')">Request a Process Consultation</button></div>
+    </div>
+    </div>
+  </div>
+
+  <div class="med-also-section section">
+    <div class="section-inner">
+      <div class="sec-label" style="color:rgba(255,255,255,0.5);margin-bottom:8px">Also Relevant To</div>
+      <h2 class="sec-title" style="color:var(--white);margin-bottom:14px">Frequently Evaluated Together</h2>
+      <p style="color:rgba(255,255,255,0.72);font-size:15px;line-height:1.8;max-width:680px;margin-bottom:28px">Fabrication and inspection rarely operate in isolation. These solution areas are frequently evaluated alongside what you have just explored &mdash; and often deployed together across the same facility.</p>
+      <div class="semi-also-cards">
+      <div class="semi-also-card" onclick="showPage('semi-gas')">
+        <h3>Gas, Chemical &amp; Wet Process Solutions</h3>
+        <p>Chemical concentration analysis, specialty gas equipment and wet process chemical supply for the same semiconductor and cleanroom environments where fabrication and inspection systems operate.</p>
+        <div class="semi-also-card-link">Learn More &#8594;</div>
+      </div>
+      <div class="semi-also-card" onclick="showPage('semi-heating')">
+        <h3>Industrial Heating Solutions</h3>
+        <p>Precision heating jackets, thermal insulation and multi-zone temperature control for process piping and OEM equipment &mdash; frequently specified alongside furnace systems and bonding process environments.</p>
+        <div class="semi-also-card-link">Learn More &#8594;</div>
+      </div>
+      </div>
+      <div class="semi-cross-sell">
+        <h3>Inspection Intelligence and Equipment Health &mdash; Together</h3>
+        <p>Wafer inspection tells you what came out of your process. Predictive equipment health monitoring tells you what is happening inside it. Deploying inspection systems alongside smart sensor monitoring for your diffusion furnaces and vacuum pumps gives your engineering team a fuller picture &mdash; catching process drift before it reaches the inspection stage.</p>
+        <button class="btn-primary" onclick="showPage('contact')">Talk to Our Team &#8594;</button>
+      </div>
+      <p class="semi-parts-xlink"><span onclick="showPage('semi-parts')">Parts and consumables for this equipment &#8594;</span></p>
+    </div>
+  </div>
+  <div class="med-cta-strip">
+    <h2>Ready to Strengthen Your Fabrication and Inspection Capability?</h2>
+    <p>Whether you are evaluating a specific inspection system, assessing furnace capacity for a new process, or scoping a bonding solution for advanced packaging &mdash; our team is ready to work through the requirements with you. No pressure, no generic pitch &mdash; just an honest conversation.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:10px">
+      <button class="btn-primary" onclick="showPage('contact')">Get in Touch &#8594;</button>
+      <button class="btn-outline-white" onclick="showPage('semi');setTimeout(function(){document.getElementById('semi-resources').scrollIntoView({behavior:'smooth'})},350)">Download Brochures</button>
     </div>
   </div>
   <footer>
@@ -3621,7 +3811,7 @@ function showMedTab(page, sectionId) {
       <div class="breadcrumb" onclick="showPage('semi')">&#8592; Semiconductor &amp; Industrial Solutions</div>
       <div style="font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.55);font-family:'Syne',sans-serif;margin-bottom:14px">Gas, Chemical &amp; Wet Process Solutions</div>
       <h1 style="font-family:'Montserrat',sans-serif;font-size:clamp(26px,3.6vw,50px);font-weight:800;color:var(--white);line-height:1.1;letter-spacing:-0.025em;margin-bottom:18px;max-width:760px">Measure, Deliver and Treat the Gases and Chemicals in Your Process.</h1>
-      <p style="color:rgba(255,255,255,0.75);font-size:15.5px;line-height:1.85;max-width:640px;margin-bottom:26px">Kromax South Asia supplies and supports gas, chemical and wet process systems for semiconductor and electronics manufacturing in Singapore and Malaysia. The range covers real-time concentration analysis for wet baths, specialty gas delivery equipment, exhaust gas scrubbers and vacuum line protection. We specify each system from your chemistry, gas list and site safety standard, and stay involved through delivery, commissioning and support.</p>
+      <p style="color:rgba(255,255,255,0.75);font-size:15.5px;line-height:1.85;max-width:640px;margin-bottom:26px">Kromax South Asia supplies and supports gas, chemical and wet process systems for semiconductor and electronics manufacturing in Singapore and Malaysia. The range covers real-time concentration analysis for wet baths, specialty gas equipment, exhaust gas scrubbers and vacuum line protection. Our engineers work with your process, facilities and EHS teams to specify each system from your chemistry, gas list and site safety standard.</p>
       <button class="btn-primary" onclick="document.querySelector('#page-semi-gas .med-tab-bar-wrap').scrollIntoView({behavior:'smooth'})">Explore Our Solutions &#8595;</button>
     </div>
   </div>
@@ -3657,9 +3847,9 @@ function showMedTab(page, sectionId) {
     <div class="med-cat-tab-bar">
       <div class="med-tab-inner">
         <div class="med-cat-tab act" onclick="medTabClick(this,'tab-analysis')">Chemical Concentration Analysis</div>
-        <div class="med-cat-tab" onclick="medTabClick(this,'tab-gas')">Specialty Gas Delivery Systems</div>
+        <div class="med-cat-tab" onclick="medTabClick(this,'tab-gas')">Specialty Gas Equipment</div>
         <div class="med-cat-tab" onclick="medTabClick(this,'tab-scrubbers')">Industrial Scrubbers &amp; Abatement</div>
-        <div class="med-cat-tab" onclick="medTabClick(this,'tab-vacuum')">Vacuum Backflow Protection</div>
+        <div class="med-cat-tab" onclick="medTabClick(this,'tab-vacuum')">Vacuum Line Protection</div>
       </div>
     </div>
   </div>
@@ -3669,7 +3859,7 @@ function showMedTab(page, sectionId) {
     <div class="section-inner">
     <div class="semi-img-ph" style="height:220px;margin-bottom:24px">[ Compact Analyser Beside a Wet Bench or Chemical Circulation Line ]</div>
     <h2 class="semi-tab-h2">Chemical Concentration Analysis</h2>
-    <p class="semi-tab-intro">Our real-time chemical concentration analyser measures what is in your bath continuously, by light and not by reagent. Using absorption spectroscopy across the UV, visible and near-infrared range, it reports several components at once every 10&nbsp;s, with no reagents, no manual sampling and nothing added to the bath.</p>
+    <p class="semi-tab-intro">Our real-time chemical concentration analyser measures what is in your bath by light, not by reagent. Using absorption spectroscopy across the UV, visible and near-infrared range, it reports several components every 10&nbsp;s, giving your process engineers a live view of concentration between laboratory checks.</p>
     <div class="med-highlight-grid">
       <div class="med-highlight-item">
         <h4>From a 15-Minute Titration to a 10-Second Reading</h4>
@@ -3684,9 +3874,10 @@ function showMedTab(page, sectionId) {
       <div class="semi-stat-grid">
         <div><div class="semi-stat-num">10&nbsp;s</div><div class="semi-stat-desc">Between readings, continuous and inline</div></div>
         <div><div class="semi-stat-num">Up to 8</div><div class="semi-stat-desc">Components measured at once in one bath</div></div>
-        <div><div class="semi-stat-num">No reagents</div><div class="semi-stat-desc">Optical measurement with no consumables</div></div>
+        <div><div class="semi-stat-num">Zero</div><div class="semi-stat-desc">Reagents or test papers used in measurement</div></div>
         <div><div class="semi-stat-num">30+</div><div class="semi-stat-desc">Patents worldwide across light source, sensor and algorithm</div></div>
       </div>
+      <p class="semi-stat-fine">Number of components depends on analyser configuration and bath chemistry.</p>
     </div>
     <div class="semi-img-ph" style="height:200px;margin-bottom:24px">[ Measurement Loop Diagram: Light Source &#8594; Process Liquid &#8594; Sensor &#8594; Concentration Data &#8594; Dosing System ]</div>
     <p class="semi-tab-capability">The analyser is used on wet processes in semiconductor front-end, advanced packaging and PCB manufacturing, including cleaning, etching, developing, stripping and plating baths such as SC-1, SC-2, SPM, HF and TMAH. Circulation and clamp-on versions fit new and existing lines, and live data connects to automatic dosing systems through PLC or Modbus communication. Its optical sensing design holds more than 30 patents worldwide.</p>
@@ -3696,18 +3887,18 @@ function showMedTab(page, sectionId) {
       <div class="semi-gallery-img">[ Monitoring Screen ]</div>
     </div>
     <div class="semi-inline-cta">
-      <div><h3>Can Your Chemistry Be Monitored in Real Time?</h3><p>Send us your process and the components you need to track. We will tell you which ones the analyser can measure and how it would connect to your line.</p></div>
-      <div style="flex-shrink:0"><button class="btn-primary" onclick="showGatedForm('Request a Feasibility Check','enquiry')">Request a Feasibility Check</button></div>
+      <div><h3>Can Your Bath Be Measured?</h3><p>Send us your process and the components you need to track. We will tell you which ones the analyser can measure and how it would connect to your line.</p></div>
+      <div style="flex-shrink:0"><button class="btn-primary" onclick="showGatedForm('Request a Chemistry Check','enquiry')">Request a Chemistry Check</button></div>
     </div>
     </div>
   </div>
 
-  <!-- TAB 2: SPECIALTY GAS DELIVERY SYSTEMS -->
+  <!-- TAB 2: SPECIALTY GAS EQUIPMENT -->
   <div class="med-product-section" id="tab-gas">
     <div class="section-inner">
     <div class="semi-img-ph" style="height:220px;margin-bottom:24px">[ Row of Gas Cabinets or Bulk Gas System Installed on Site ]</div>
-    <h2 class="semi-tab-h2">Specialty Gas Delivery Systems</h2>
-    <p class="semi-tab-intro">From the bulk gas station to the gas box beside the process tool, we supply and support the equipment that delivers specialty gases and liquid precursors safely and at stable purity. Each system is engineered to your gas list, consumption and layout, then assembled and tested in a cleanroom before delivery.</p>
+    <h2 class="semi-tab-h2">Specialty Gas Equipment</h2>
+    <p class="semi-tab-intro">Specialty gases need to reach each tool at the right purity, pressure and flow. From the bulk gas station to the gas box beside the process tool, we supply and support the equipment that gets them there, engineered to your gas list, consumption and layout, as a complete system or as individual units.</p>
     <div class="med-highlight-grid">
       <div class="med-highlight-item">
         <h4>Safety Functions Inside Every Cabinet</h4>
@@ -3735,7 +3926,7 @@ function showMedTab(page, sectionId) {
     </div>
     <div class="semi-acc-single" style="margin-top:24px">
       <div class="med-acc-item">
-        <button class="med-acc-trigger" onclick="toggleMedAcc(this)">Gas Supply Systems <span class="med-acc-arrow">&#9662;</span></button>
+        <button class="med-acc-trigger" onclick="toggleMedAcc(this)">Gas Supply: Bulk Systems, Cabinets and Racks <span class="med-acc-arrow">&#9662;</span></button>
         <div class="med-acc-body"><p class="semi-acc-p">Bulk specialty gas systems serve gases used in large volume, such as silane, ammonia, nitrogen trifluoride and chlorine. They feed the whole fab from one central source using ISO tanks, ton cylinders or Y-cylinders, which means fewer cylinder changes and less manual handling. For hazardous gases used in smaller quantities, enclosed gas cabinets hold up to four cylinders with full safety systems built in. Open gas racks supply lower-hazard gases such as nitrogen, argon and oxygen through shared piping.</p></div>
       </div>
       <div class="med-acc-item">
@@ -3748,7 +3939,7 @@ function showMedTab(page, sectionId) {
       </div>
     </div>
     <div class="semi-inline-cta">
-      <div><h3>Planning a New Gas Line or Tool Hook-Up?</h3><p>Send us your gas list and tool layout, with your project timeline. We will reply with a recommended configuration for your site.</p></div>
+      <div><h3>Planning a Gas Room or Adding a Tool?</h3><p>Send us your gas list and tool layout, with your project timeline. We will reply with a recommended configuration and advise on the safety review and schedule.</p></div>
       <div style="flex-shrink:0"><button class="btn-primary" onclick="showGatedForm('Request a Gas System Consultation','enquiry')">Request a Gas System Consultation</button></div>
     </div>
     </div>
@@ -3763,21 +3954,21 @@ function showMedTab(page, sectionId) {
     <div class="med-highlight-grid">
       <div class="med-highlight-item">
         <h4>The Abatement Method Follows the Gas</h4>
-        <p>Flammable gases such as silane and hydrogen, perfluorinated gases such as CF&#8324;, NF&#8323; and SF&#8326;, and corrosive gases such as chlorine and HF each need a different treatment. We recommend the method for each tool and confirm the expected removal efficiency for your gases, up to 99%*, during the abatement review.</p>
+        <p>Hydrides, halogens, flammable gases and PFCs need different treatment. Dry adsorption handles toxic and corrosive gases, thermal systems oxidise flammable gases, and plasma or catalytic systems break down PFCs such as CF&#8324;, SF&#8326; and NF&#8323;. We confirm the expected removal efficiency for your gases, up to 99%*, during the abatement review.</p>
       </div>
       <div class="med-highlight-item">
         <h4>The Tool Stays Protected During Maintenance</h4>
-        <p>On dry scrubbers, a backup absorber and automatic bypass keep the tool protected while media is changed. On thermal-wet units, chambers and spray systems open quickly, and routine cleaning typically takes about one hour. PLC interlocks monitor inlet pressure, temperature and water level throughout.</p>
+        <p>Abatement uptime protects tool uptime. On dry scrubbers, a backup absorber and automatic bypass keep the tool protected while media is changed. On thermal-wet units, chambers and spray systems open quickly, and routine cleaning typically takes about one hour.</p>
       </div>
     </div>
     <div class="semi-stat-strip">
       <div class="semi-stat-grid">
-        <div><div class="semi-stat-num">Up to 99%*</div><div class="semi-stat-desc">Removal efficiency, depending on gas and method</div></div>
+        <div><div class="semi-stat-num">Up to 99%*</div><div class="semi-stat-desc">Destruction and removal efficiency on PFC process gases</div></div>
         <div><div class="semi-stat-num">5</div><div class="semi-stat-desc">Abatement methods in one range</div></div>
         <div><div class="semi-stat-num">About 1&nbsp;h</div><div class="semi-stat-desc">Typical cleaning time on thermal-wet units</div></div>
         <div><div class="semi-stat-num">Zero</div><div class="semi-stat-desc">Water use and wastewater with dry-type scrubbers</div></div>
       </div>
-      <p class="semi-stat-fine">*From partner test data for selected gases and configurations. The figure for your gas and flow is confirmed during the abatement review.</p>
+      <p class="semi-stat-fine">*Depends on gas species, concentration, flow rate and system configuration. From partner test data. The figure for your gas and flow is confirmed during the abatement review.</p>
     </div>
     <p class="semi-tab-capability">The range includes compact dry scrubbers for implant, etch and CVD tools, thermal-wet and plasma-wet systems for flammable and perfluorinated gases, catalytic units for low-flow lines, and central towers for facility exhaust. Design and service for waste gas treatment are ISO 9001 certified, and selected models have been assessed to SEMI S2. All units have PLC and touchscreen control, with communication options for your monitoring system.</p>
     <div class="semi-gallery">
@@ -3792,7 +3983,7 @@ function showMedTab(page, sectionId) {
       </div>
       <div class="med-acc-item">
         <button class="med-acc-trigger" onclick="toggleMedAcc(this)">Central Scrubbers and Emergency Backup <span class="med-acc-arrow">&#9662;</span></button>
-        <div class="med-acc-body"><p class="semi-acc-p">Central scrubber towers treat facility exhaust streams carrying gases such as nitrogen oxides, SO&#8322;, HCl or ammonia, using wet stages, dry stages or both. For gas rooms and chemical stores, an emergency scrubber is kept on standby for accidental release and is interlocked with the gas detectors. Movable scrubbers provide temporary backup during maintenance or tool moves, so exhaust treatment continues while permanent equipment is offline.</p></div>
+        <div class="med-acc-body"><p class="semi-acc-p">Central scrubber towers treat facility exhaust streams carrying gases such as nitrogen oxides, SO&#8322;, HCl or ammonia, using wet stages, dry stages or both. For gas rooms and chemical stores, an emergency scrubber is interlocked with the gas detectors and treats the room exhaust if a leak of a gas such as chlorine, arsine or phosphine is detected. Movable scrubbers provide temporary backup during maintenance or tool moves, so exhaust treatment continues while permanent equipment is offline.</p></div>
       </div>
       <div class="med-acc-item">
         <button class="med-acc-trigger" onclick="toggleMedAcc(this)">Absorbent Media and Second-Source Supply <span class="med-acc-arrow">&#9662;</span></button>
@@ -3801,16 +3992,16 @@ function showMedTab(page, sectionId) {
       <p style="margin-top:10px;font-size:13px"><span class="semi-text-link" onclick="showGatedForm('Media Compatibility Check','enquiry')">Already running scrubbers? Ask us for a media compatibility check. &#8594;</span></p>
     </div>
     <div class="semi-inline-cta">
-      <div><h3>Which Abatement Method Fits Your Exhaust?</h3><p>Send us your tool list or exhaust data, with the utilities available on site. We will recommend a method and configuration for each line.</p></div>
+      <div><h3>Which Abatement Method Fits Your Exhaust?</h3><p>Send us your tool list or exhaust data, with the utilities available on site. We will recommend a method and configuration for each line, and explain the maintenance each option needs.</p></div>
       <div style="flex-shrink:0"><button class="btn-primary" onclick="showGatedForm('Request an Abatement Review','enquiry')">Request an Abatement Review</button></div>
     </div>
     </div>
   </div>
 
-  <!-- TAB 4: VACUUM BACKFLOW PROTECTION (lean tab: no gallery, no video) -->
+  <!-- TAB 4: VACUUM LINE PROTECTION (lean tab: no gallery, no video) -->
   <div class="med-product-section" id="tab-vacuum">
     <div class="section-inner">
-    <h2 class="semi-tab-h2">Vacuum Backflow Protection</h2>
+    <h2 class="semi-tab-h2">Vacuum Line Protection</h2>
     <p class="semi-tab-intro">Our quick seal valve protects process chambers at the moment a vacuum pump stops. Installed at the pump inlet, it seals within 0.1&nbsp;s*, while a main valve needs about 2&nbsp;s to close, and is designed to stop backflow gas and particles before they reach the chamber and the wafers inside it.</p>
     <div class="med-highlight-grid">
       <div class="med-highlight-item">
@@ -3838,7 +4029,7 @@ function showMedTab(page, sectionId) {
     </div>
     <p class="semi-tab-capability">The valve is supplied in standard vacuum flange sizes for dry pump and turbo pump lines, with custom dimensions and an optional heated version for processes that form by-products. More than 2,000 units* are installed in production fabs. It also protects pump bearings and rotors during an emergency stop, which helps the tool return to production sooner.</p>
     <div class="semi-inline-cta">
-      <div><h3>Which Size Fits Your Pump Line?</h3><p>Tell us your pump model, flange size and process. We will confirm which valve configuration fits your tool, or whether custom dimensions are needed.</p></div>
+      <div><h3>Which Size Fits Your Pump Line?</h3><p>Tell us your pump model, flange size and process. We will confirm which valve configuration fits your tool and share test data from comparable installations.</p></div>
       <div style="flex-shrink:0"><button class="btn-primary" onclick="showGatedForm('Request a Fit Check','enquiry')">Request a Fit Check</button></div>
     </div>
     </div>
@@ -3849,7 +4040,7 @@ function showMedTab(page, sectionId) {
     <div class="section-inner">
       <div>
         <h3>Process Materials on Request</h3>
-        <p>Kromax South Asia also supplies selected electronic specialty gases and formulated wet chemicals, including a photoresist stripper for positive and negative resists. Send us the product, grade and quantity, and we will confirm availability, packaging and documentation.</p>
+        <p>Kromax South Asia also supplies selected electronic specialty gases and formulated wet chemicals, including a photoresist stripper for positive and negative resists. Each material comes with a current safety data sheet, GHS labelling and transport classification for your EHS review. Send us the product, grade and quantity, and we will confirm availability and supply arrangements.</p>
       </div>
       <button class="btn-outline" onclick="showGatedForm('Ask About a Material','enquiry')">Ask About a Material</button>
     </div>
@@ -3882,7 +4073,7 @@ function showMedTab(page, sectionId) {
   </div>
   <div class="med-cta-strip">
     <h2>Which Part of Your Gas or Chemical System Are You Reviewing?</h2>
-    <p>It can be one wet bench, a full gas system or an exhaust treatment review. We look at your process first and recommend only the equipment that fits it. The first discussion is technical, with no obligation.</p>
+    <p>From a single analyser or gas cabinet to a full gas room and abatement plan, we look at your process first and recommend only the equipment that fits it. The first discussion is technical, with no obligation.</p>
     <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:10px">
       <button class="btn-primary" onclick="showPage('contact')">Get in Touch &#8594;</button>
       <button class="btn-outline-white" onclick="showPage('semi');setTimeout(function(){document.getElementById('semi-resources').scrollIntoView({behavior:'smooth'})},350)">Download Brochures</button>
@@ -7609,6 +7800,7 @@ function _validateRequired(btn) {
 var _gatedMode = 'download';
 var _GATED_COPY = {
   download: { label:'Gated Download', intro:'Please complete the form below. Your download link will be sent to your email.', btn:'Get Access \u2192', sending:'Sending download link...', done:'Download link sent to your email!', fine:'By submitting, you agree to receive relevant communications from Kromax South Asia. We respect your privacy.' },
+  consult:  { label:'Process Consultation', intro:'Tell us about your application. Our team will be in touch within 1 business day.', btn:'Submit Enquiry', sending:'Sending...', done:'Thank you. Our team will be in touch within 1 business day.', fine:'Your details will not be shared with third parties.' },
   enquiry:  { label:'Enquiry', intro:'Tell us about your process. We will follow up within 1 business day.', btn:'Send Request', sending:'Sending...', done:'Thank you. We will follow up within 1 business day.', fine:'Your details are used only to answer this enquiry. They may be shared with our manufacturing partner where a technical evaluation is needed.' }
 };
 function showGatedForm(title, mode) {
