@@ -1819,6 +1819,57 @@
   .semi-stub .semi-stub-list-item { background:var(--white); border:1.5px solid var(--border); border-radius:10px; padding:14px 16px; }
   .semi-stub .semi-stub-list-item h4 { font-family:'Montserrat',sans-serif; font-size:12px; font-weight:700; color:var(--dark-navy); margin-bottom:4px; line-height:1.35; }
   .semi-stub .semi-stub-list-item p { font-size:11.5px; color:var(--gray); line-height:1.5; margin:0; max-width:none; }
+  /* ── Semi L3: shared bits for gas + parts pages (2026-12) ── */
+  .semi-tab-h2 { font-family:'Montserrat',sans-serif; font-size:clamp(20px,2.4vw,30px); font-weight:800; color:var(--dark-navy); letter-spacing:-0.02em; margin-bottom:14px; line-height:1.2; }
+  .semi-tab-intro { font-size:15px; color:var(--gray); line-height:1.85; max-width:760px; margin-bottom:24px; }
+  .semi-tab-capability { font-size:14.5px; color:var(--gray); line-height:1.88; margin:20px 0 0; border-top:1px solid var(--border); padding-top:20px; }
+  .semi-acc-p { font-size:13.5px; color:var(--gray); line-height:1.8; padding:8px 0; }
+  .semi-text-link { color:var(--kblue); font-weight:700; cursor:pointer; font-family:'Montserrat',sans-serif; }
+  .semi-text-link:hover { text-decoration:underline; }
+  .semi-seq { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:8px 0 4px; }
+  .semi-seq-frame { background:var(--white); border:1.5px solid var(--border); border-radius:10px; padding:18px 18px 16px; }
+  .semi-seq-num { width:26px; height:26px; border-radius:50%; background:var(--kblue); color:var(--white); font-family:'Montserrat',sans-serif; font-weight:800; font-size:12px; display:flex; align-items:center; justify-content:center; margin-bottom:10px; }
+  .semi-seq-frame h4 { font-family:'Montserrat',sans-serif; font-size:13px; font-weight:800; color:var(--dark-navy); margin-bottom:4px; }
+  .semi-seq-frame p { font-size:12.5px; color:var(--gray); line-height:1.6; margin:0; }
+  .semi-materials-band { background:var(--kblue-50); border-top:1px solid var(--kblue-light); border-bottom:1px solid var(--kblue-light); padding:40px 56px; }
+  .semi-materials-band .section-inner { display:flex; align-items:center; justify-content:space-between; gap:28px; }
+  .semi-materials-band h3 { font-family:'Montserrat',sans-serif; font-size:17px; font-weight:800; color:var(--dark-navy); margin-bottom:6px; }
+  .semi-materials-band p { font-size:14px; color:var(--gray); line-height:1.75; max-width:720px; margin:0; }
+  .semi-materials-band .btn-outline, #partsModal .btn-outline { flex-shrink:0; color:var(--kblue); border-color:var(--kblue); font-weight:700; }
+  .semi-materials-band .btn-outline:hover, #partsModal .btn-outline:hover { background:var(--kblue); color:var(--white); border-color:var(--kblue); }
+  .semi-parts-xlink { margin-top:18px; font-size:13px; }
+  .semi-parts-xlink span { color:var(--kyellow); font-weight:700; cursor:pointer; font-family:'Montserrat',sans-serif; }
+  .semi-also-cards.five { grid-template-columns:repeat(3,1fr); }
+  .parts-chips-wrap { position:relative; margin-bottom:26px; }
+  .parts-chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .parts-chip { padding:7px 15px; border-radius:100px; border:1.5px solid var(--border); background:var(--white); font-family:'Montserrat',sans-serif; font-size:12.5px; font-weight:600; color:var(--dark-navy); cursor:pointer; transition:background .18s ease,color .18s ease,border-color .18s ease; }
+  .parts-chip:hover { background:var(--kblue); color:var(--white); border-color:var(--kblue); }
+  .parts-chip-other { border-style:dashed; }
+  .parts-band-label { font-family:'Syne',sans-serif; font-size:11px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--kblue); margin:0 0 10px; }
+  .parts-acc .med-acc-item { scroll-margin-top:150px; }
+  .parts-acc .med-acc-trigger { padding:15px 18px; }
+  .parts-acc-title { display:block; font-size:14px; }
+  .parts-acc-sum { display:block; font-family:'DM Sans',sans-serif; font-size:12.5px; font-weight:400; color:var(--gray); margin-top:3px; }
+  .parts-list-label { font-family:'Montserrat',sans-serif; font-size:11.5px; font-weight:700; color:var(--dark-navy); margin-top:6px; }
+  .parts-used { font-size:12.5px; color:var(--gray); line-height:1.65; margin:14px 0 6px; font-style:italic; }
+  .parts-related { font-size:12.5px; margin:0 0 6px; }
+  .parts-fine { font-size:11px; color:var(--gray); font-style:italic; margin:-2px 0 8px; }
+  .parts-acc .med-acc-enquire { margin-top:10px; }
+  #partsModal .parts-urgent { display:flex; align-items:center; gap:8px; font-size:13px; color:var(--dark-navy); margin:4px 0 8px; cursor:pointer; }
+  #partsModal .parts-urgent input { width:auto; }
+  @media (max-width:1024px) {
+    .semi-also-cards.five { grid-template-columns:repeat(2,1fr); }
+  }
+  @media (max-width:768px) {
+    .semi-seq { grid-template-columns:1fr; }
+    .semi-materials-band { padding:32px 24px; }
+    .semi-materials-band .section-inner { flex-direction:column; align-items:flex-start; }
+    .semi-also-cards.five { grid-template-columns:1fr; }
+    .parts-chips-wrap::after { content:'\203A'; position:absolute; right:0; top:0; bottom:0; width:40px; display:flex; align-items:center; justify-content:flex-end; font-size:22px; color:var(--kblue); background:linear-gradient(90deg,rgba(255,255,255,0),var(--white) 70%); pointer-events:none; }
+    .parts-chips { flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; padding-right:40px; }
+    .parts-chips::-webkit-scrollbar { display:none; }
+    .parts-chip { flex-shrink:0; }
+  }
   @media (max-width:1024px) {
     .semi-sol-grid { grid-template-columns:repeat(2,1fr); }
     .semi-kw-grid { grid-template-columns:repeat(2,1fr); }
@@ -1969,8 +2020,8 @@ function showMedTab(page, sectionId) {
               <div class="mega-sub-item" onclick="showPage('semi-predictive')">Predictive Equipment Health &amp; Monitoring</div>
               <div class="mega-sub-item" onclick="showPage('semi-heating')">Industrial Heating Solutions</div>
               <div class="mega-sub-item" onclick="showPage('semi-fab')">Fabrication &amp; Inspection Equipment<span class="mega-cs-badge">Soon</span></div>
-              <div class="mega-sub-item" onclick="showPage('semi-gas')">Gas, Chemical &amp; Wet Process Solutions<span class="mega-cs-badge">Soon</span></div>
-              <div class="mega-sub-item" onclick="showPage('semi-parts')">Parts, Maintenance &amp; Consumables<span class="mega-cs-badge">Soon</span></div>
+              <div class="mega-sub-item" onclick="showPage('semi-gas')">Gas, Chemical &amp; Wet Process Solutions</div>
+              <div class="mega-sub-item" onclick="showPage('semi-parts')">Parts, Maintenance &amp; Consumables</div>
             </div>
             <div class="mega-sub" id="mega-medical">
               <div class="mega-sub-label">Healthcare &amp; Medical</div>
@@ -2590,13 +2641,11 @@ function showMedTab(page, sectionId) {
           <div class="semi-sol-link">Learn More &#8594;</div>
         </div>
         <div class="semi-sol-card" style="background-image:url('images/unsplash/photo-1569428034239-f9565e32e224-w600.jpg')" onclick="showPage('semi-gas')">
-          <span class="semi-cs-badge">Coming Soon</span>
           <h3>Gas, Chemical &amp; Wet Process Solutions</h3>
           <p>Real-time chemical concentration analysis, specialty gas equipment, industrial scrubbers and wet process chemical supply for semiconductor and cleanroom environments.</p>
           <div class="semi-sol-link">Learn More &#8594;</div>
         </div>
         <div class="semi-sol-card" style="background-image:url('images/unsplash/photo-1585435557343-3b092031a831-w600.jpg')" onclick="showPage('semi-parts')">
-          <span class="semi-cs-badge">Coming Soon</span>
           <h3>Parts, Maintenance &amp; Consumables</h3>
           <p>Genuine sealing solutions, custom fabrication materials, fittings, cleanroom components and circuit board diagnostics &mdash; across all product lines with responsive reorder support.</p>
           <div class="semi-sol-link">Learn More &#8594;</div>
@@ -3040,6 +3089,7 @@ function showMedTab(page, sectionId) {
         <p>OptiSave and iEECMS are designed to work together. OptiSave optimises your chiller plant consumption at system level. iEECMS monitors energy usage at individual equipment level across your entire facility. Together they give you complete visibility and control — from the chiller room to the production floor.</p>
         <button class="btn-primary" onclick="showPage('contact')">Talk to Our Team &#8594;</button>
       </div>
+      <p class="semi-parts-xlink"><span onclick="showPage('semi-parts')">Parts and consumables for this equipment &#8594;</span></p>
     </div>
   </div>
   <div class="med-cta-strip">
@@ -3227,6 +3277,7 @@ function showMedTab(page, sectionId) {
         <p>InControl Engineering’s smart sensors and the iEECMS energy monitoring platform are designed to work alongside each other. Equipment health data and energy consumption data from the same assets, surfaced in the same facility management workflow — giving your engineering team a fuller picture of what is happening on the floor and why.</p>
         <button class="btn-primary" onclick="showPage('contact')">Talk to Our Team &#8594;</button>
       </div>
+      <p class="semi-parts-xlink"><span onclick="showPage('semi-parts')">Parts and consumables for this equipment &#8594;</span></p>
     </div>
   </div>
   <div class="med-cta-strip">
@@ -3464,6 +3515,7 @@ function showMedTab(page, sectionId) {
         <p>BriskHeat custom heating jackets and InControl Engineering’s Heating Element Resistance Smart Sensor (HERSS) are a natural pairing — one delivers precise, uniform heat to your diffusion furnace elements, the other monitors those elements continuously at 100µs sampling to detect degradation before it causes wafer scrap or recipe failure. Two solutions, one complete picture of your thermal process.</p>
         <button class="btn-primary" onclick="showPage('contact')">Talk to Our Team &#8594;</button>
       </div>
+      <p class="semi-parts-xlink"><span onclick="showPage('semi-parts')">Parts and consumables for this equipment &#8594;</span></p>
     </div>
   </div>
   <div class="med-cta-strip">
@@ -3561,27 +3613,279 @@ function showMedTab(page, sectionId) {
   </footer>
 </div>
 
-<!-- ════════════════ GAS, CHEMICAL & WET PROCESS (STUB) -->
+<!-- ════════════════ GAS, CHEMICAL & WET PROCESS -->
 <div id="page-semi-gas" class="page">
-  <div class="med-sub-hero" style="background:linear-gradient(135deg,var(--dark-navy) 0%,#112065 100%)">
-    <div class="med-sub-hero-overlay" style="background:none"></div>
+  <div class="med-sub-hero" style="background:url('images/unsplash/photo-1532187863486-abf9dbad1b69-w1400.jpg') center/cover no-repeat">
+    <div class="med-sub-hero-overlay"></div>
     <div class="med-sub-hero-content">
       <div class="breadcrumb" onclick="showPage('semi')">&#8592; Semiconductor &amp; Industrial Solutions</div>
+      <div style="font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.55);font-family:'Syne',sans-serif;margin-bottom:14px">Gas, Chemical &amp; Wet Process Solutions</div>
+      <h1 style="font-family:'Montserrat',sans-serif;font-size:clamp(26px,3.6vw,50px);font-weight:800;color:var(--white);line-height:1.1;letter-spacing:-0.025em;margin-bottom:18px;max-width:760px">Measure, Deliver and Treat the Gases and Chemicals in Your Process.</h1>
+      <p style="color:rgba(255,255,255,0.75);font-size:15.5px;line-height:1.85;max-width:640px;margin-bottom:26px">Kromax South Asia supplies and supports gas, chemical and wet process systems for semiconductor and electronics manufacturing in Singapore and Malaysia. The range covers real-time concentration analysis for wet baths, specialty gas delivery equipment, exhaust gas scrubbers and vacuum line protection. We specify each system from your chemistry, gas list and site safety standard, and stay involved through delivery, commissioning and support.</p>
+      <button class="btn-primary" onclick="document.querySelector('#page-semi-gas .med-tab-bar-wrap').scrollIntoView({behavior:'smooth'})">Explore Our Solutions &#8595;</button>
     </div>
   </div>
-  <div class="semi-stub">
-    <div style="font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--kblue);font-family:'Montserrat',sans-serif;margin-bottom:14px">Coming Soon</div>
-    <h1 class="sec-title" style="font-size:clamp(22px,2.6vw,36px);margin-bottom:12px">Gas, Chemical &amp; Wet Process Solutions</h1>
-    <p style="font-size:15px;color:var(--gray);line-height:1.85;max-width:560px;margin-bottom:24px">Gas, chemical and wet process equipment for semiconductor fabs and cleanroom environments across Southeast Asia. Speak to our team for product selection, system design and technical specifications.</p>
-    <div class="semi-stub-list">
-      <div class="semi-stub-list-item"><h4>Real-Time Chemical Concentration Analysers</h4><p>In-line monitoring for HF, H&#8322;O&#8322;, NaOH, CP and wet process chemistries</p></div>
-      <div class="semi-stub-list-item"><h4>Specialty Gas Equipment</h4><p>Gas delivery, purification and monitoring systems for cleanroom process gases</p></div>
-      <div class="semi-stub-list-item"><h4>Industrial Exhaust Gas Scrubbers</h4><p>Acid, alkali and solvent abatement for semiconductor cleanroom exhaust systems</p></div>
-      <div class="semi-stub-list-item"><h4>Wet Process Chemical Supply</h4><p>Bulk chemical storage, distribution and dispensing systems for fabs</p></div>
+  <div class="med-adv-section section">
+    <div class="section-inner">
+      <div class="sec-label">Key Advantages</div>
+      <h2 class="sec-title">Why Gas, Chemical &amp; Wet Process Solutions?</h2>
+      <div class="med-adv-grid" style="margin-top:28px">
+        <div class="med-adv-card">
+          <div class="med-adv-icon">1</div>
+          <h3>See Changes as They Happen</h3>
+          <p>Bath concentration, gas leak status and scrubber operating conditions are monitored continuously. Your engineers can correct a change while the process is still within limits, and the data is recorded for review.</p>
+        </div>
+        <div class="med-adv-card">
+          <div class="med-adv-icon">2</div>
+          <h3>Safety Designed into the Hardware</h3>
+          <p>Leak detection, automatic shut-off, purge cycles and interlocks are part of the equipment itself, designed to recognised guidelines such as SEMI S2. These functions work without relying on a manual step.</p>
+        </div>
+        <div class="med-adv-card">
+          <div class="med-adv-icon">3</div>
+          <h3>Specified for Your Process</h3>
+          <p>Our engineers start from your chemistry, gas list, flow rates and floor space, then select and configure each analyser, cabinet and scrubber for the line it will serve, including lines already in production.</p>
+        </div>
+        <div class="med-adv-card">
+          <div class="med-adv-icon">4</div>
+          <h3>One Project Team in Singapore and Malaysia</h3>
+          <p>Monitoring, gas delivery and abatement are planned together by one team with offices in Singapore and Malaysia, so you have one point of contact from first enquiry through delivery and support.</p>
+        </div>
+      </div>
     </div>
-    <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
-      <button class="btn-primary" onclick="showGatedForm('Gas, Chemical &amp; Wet Process Solutions &mdash; Product Enquiry')">Enquire About This Portfolio &#8594;</button>
-      <button class="btn-outline" onclick="showPage('semi')">&#8592; Back to Semiconductor &amp; Industrial</button>
+  </div>
+  <div class="med-tab-bar-wrap">
+    <div class="med-cat-tab-bar">
+      <div class="med-tab-inner">
+        <div class="med-cat-tab act" onclick="medTabClick(this,'tab-analysis')">Chemical Concentration Analysis</div>
+        <div class="med-cat-tab" onclick="medTabClick(this,'tab-gas')">Specialty Gas Delivery Systems</div>
+        <div class="med-cat-tab" onclick="medTabClick(this,'tab-scrubbers')">Industrial Scrubbers &amp; Abatement</div>
+        <div class="med-cat-tab" onclick="medTabClick(this,'tab-vacuum')">Vacuum Backflow Protection</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 1: CHEMICAL CONCENTRATION ANALYSIS -->
+  <div class="med-product-section act" id="tab-analysis">
+    <div class="section-inner">
+    <div class="semi-img-ph" style="height:220px;margin-bottom:24px">[ Compact Analyser Beside a Wet Bench or Chemical Circulation Line ]</div>
+    <h2 class="semi-tab-h2">Chemical Concentration Analysis</h2>
+    <p class="semi-tab-intro">Our real-time chemical concentration analyser measures what is in your bath continuously, by light and not by reagent. Using absorption spectroscopy across the UV, visible and near-infrared range, it reports several components at once every 10&nbsp;s, with no reagents, no manual sampling and nothing added to the bath.</p>
+    <div class="med-highlight-grid">
+      <div class="med-highlight-item">
+        <h4>From a 15-Minute Titration to a 10-Second Reading</h4>
+        <p>Where baths are checked by manual titration, one result takes around 15 minutes, and the bath continues to change during that time. Continuous inline measurement gives your process engineers a live concentration trend, so dosing and bath changes follow real data and not a fixed schedule.</p>
+      </div>
+      <div class="med-highlight-item">
+        <h4>Clear Readings in Mixed, Turbid and Milky Baths</h4>
+        <p>A patented light source and sensor design keeps the optical signal strong in liquids that are normally difficult to measure. One unit follows up to 8 components in the same bath, including acids, oxidisers, solvents and metal ions such as copper, nickel and gold.</p>
+      </div>
+    </div>
+    <div class="semi-stat-strip">
+      <div class="semi-stat-grid">
+        <div><div class="semi-stat-num">10&nbsp;s</div><div class="semi-stat-desc">Between readings, continuous and inline</div></div>
+        <div><div class="semi-stat-num">Up to 8</div><div class="semi-stat-desc">Components measured at once in one bath</div></div>
+        <div><div class="semi-stat-num">No reagents</div><div class="semi-stat-desc">Optical measurement with no consumables</div></div>
+        <div><div class="semi-stat-num">30+</div><div class="semi-stat-desc">Patents worldwide across light source, sensor and algorithm</div></div>
+      </div>
+    </div>
+    <div class="semi-img-ph" style="height:200px;margin-bottom:24px">[ Measurement Loop Diagram: Light Source &#8594; Process Liquid &#8594; Sensor &#8594; Concentration Data &#8594; Dosing System ]</div>
+    <p class="semi-tab-capability">The analyser is used on wet processes in semiconductor front-end, advanced packaging and PCB manufacturing, including cleaning, etching, developing, stripping and plating baths such as SC-1, SC-2, SPM, HF and TMAH. Circulation and clamp-on versions fit new and existing lines, and live data connects to automatic dosing systems through PLC or Modbus communication. Its optical sensing design holds more than 30 patents worldwide.</p>
+    <div class="semi-gallery">
+      <div class="semi-gallery-img">[ Analyser on Wet Bench ]</div>
+      <div class="semi-gallery-img">[ Clamp-On Unit on a Line ]</div>
+      <div class="semi-gallery-img">[ Monitoring Screen ]</div>
+    </div>
+    <div class="semi-inline-cta">
+      <div><h3>Can Your Chemistry Be Monitored in Real Time?</h3><p>Send us your process and the components you need to track. We will tell you which ones the analyser can measure and how it would connect to your line.</p></div>
+      <div style="flex-shrink:0"><button class="btn-primary" onclick="showGatedForm('Request a Feasibility Check','enquiry')">Request a Feasibility Check</button></div>
+    </div>
+    </div>
+  </div>
+
+  <!-- TAB 2: SPECIALTY GAS DELIVERY SYSTEMS -->
+  <div class="med-product-section" id="tab-gas">
+    <div class="section-inner">
+    <div class="semi-img-ph" style="height:220px;margin-bottom:24px">[ Row of Gas Cabinets or Bulk Gas System Installed on Site ]</div>
+    <h2 class="semi-tab-h2">Specialty Gas Delivery Systems</h2>
+    <p class="semi-tab-intro">From the bulk gas station to the gas box beside the process tool, we supply and support the equipment that delivers specialty gases and liquid precursors safely and at stable purity. Each system is engineered to your gas list, consumption and layout, then assembled and tested in a cleanroom before delivery.</p>
+    <div class="med-highlight-grid">
+      <div class="med-highlight-item">
+        <h4>Safety Functions Inside Every Cabinet</h4>
+        <p>Gas cabinets for toxic, flammable and corrosive gases combine continuous gas detection, forced ventilation, fire detection and an emergency shut-off valve that closes within 0.5&nbsp;s* of receiving the alarm signal. Automatic cylinder switching keeps gas flowing during changeover.</p>
+      </div>
+      <div class="med-highlight-item">
+        <h4>Added Safeguards for Cylinder Changes and Power Faults</h4>
+        <p>Optional safeguards add protection during cylinder changes. A mechanical lock releases the cylinder connection only after the purge cycle is complete, a barcode check confirms the correct cylinder, and a second control power supply keeps the system running if one supply fails.</p>
+      </div>
+    </div>
+    <div class="semi-stat-strip">
+      <div class="semi-stat-grid">
+        <div><div class="semi-stat-num">0.5&nbsp;s*</div><div class="semi-stat-desc">Shut-off valve closing time after the alarm signal</div></div>
+        <div><div class="semi-stat-num">5</div><div class="semi-stat-desc">Tests on every gas box and purifier panel: pressure, helium leak, moisture, oxygen, particles</div></div>
+        <div><div class="semi-stat-num">Class 100</div><div class="semi-stat-desc">Cleanroom welding, assembly and testing (ISO Class 5)</div></div>
+        <div><div class="semi-stat-num">SEMI S2 &middot; CE</div><div class="semi-stat-desc">Liquid delivery systems assessed to SEMI S2 and CE marked</div></div>
+      </div>
+      <p class="semi-stat-fine">*Response of the gas cabinet emergency shut-off valve, from partner data. Detector response time is separate and depends on the gas and sensor.</p>
+    </div>
+    <p class="semi-tab-capability">The range covers the full gas path and is built by our manufacturing partner in its own cleanroom facility: bulk and cylinder supply, valve manifold distribution, liquid precursor delivery, precision gas mixing and point-of-use purification. Systems run on PLC control with touchscreen operation and connect to your facility SCADA for monitoring and usage records. Kromax South Asia coordinates specification, delivery and commissioning support as one project.</p>
+    <div class="semi-gallery">
+      <div class="semi-gallery-img">[ Gas Cabinet ]</div>
+      <div class="semi-gallery-img">[ Valve Manifold Box ]</div>
+      <div class="semi-gallery-img">[ Cleanroom Assembly ]</div>
+    </div>
+    <div class="semi-acc-single" style="margin-top:24px">
+      <div class="med-acc-item">
+        <button class="med-acc-trigger" onclick="toggleMedAcc(this)">Gas Supply Systems <span class="med-acc-arrow">&#9662;</span></button>
+        <div class="med-acc-body"><p class="semi-acc-p">Bulk specialty gas systems serve gases used in large volume, such as silane, ammonia, nitrogen trifluoride and chlorine. They feed the whole fab from one central source using ISO tanks, ton cylinders or Y-cylinders, which means fewer cylinder changes and less manual handling. For hazardous gases used in smaller quantities, enclosed gas cabinets hold up to four cylinders with full safety systems built in. Open gas racks supply lower-hazard gases such as nitrogen, argon and oxygen through shared piping.</p></div>
+      </div>
+      <div class="med-acc-item">
+        <button class="med-acc-trigger" onclick="toggleMedAcc(this)">Distribution and Liquid Delivery <span class="med-acc-arrow">&#9662;</span></button>
+        <div class="med-acc-body"><p class="semi-acc-p">Valve manifold boxes take one supply line and divide it to several process tools, with pressure regulation on every branch. Each branch has its own isolation valve, so one line can be closed for maintenance while the others continue to run. For liquid precursors such as TEOS, TMA and TDMAT, automatic delivery systems refill a process day tank from bulk storage. Automatic purging, automatic switching and emergency shut-off are standard, supported by leak, pressure, flame, temperature and smoke sensors.</p></div>
+      </div>
+      <div class="med-acc-item">
+        <button class="med-acc-trigger" onclick="toggleMedAcc(this)">Mixing, Purification and Tool Hook-Up <span class="med-acc-arrow">&#9662;</span></button>
+        <div class="med-acc-body"><p class="semi-acc-p">Gas mixing cabinets blend two or more gases to a set ratio at a stable flow. Where the ratio is a critical process parameter, an analyser-equipped version measures the mixture in real time and corrects it through closed-loop control. Gas boxes are custom-built from the process tool&rsquo;s piping and instrumentation drawing to fit the space available. Point-of-use purifiers remove trace impurities just before the gas enters the tool. Every panel is welded, assembled and tested in a cleanroom before shipment.</p></div>
+      </div>
+    </div>
+    <div class="semi-inline-cta">
+      <div><h3>Planning a New Gas Line or Tool Hook-Up?</h3><p>Send us your gas list and tool layout, with your project timeline. We will reply with a recommended configuration for your site.</p></div>
+      <div style="flex-shrink:0"><button class="btn-primary" onclick="showGatedForm('Request a Gas System Consultation','enquiry')">Request a Gas System Consultation</button></div>
+    </div>
+    </div>
+  </div>
+
+  <!-- TAB 3: INDUSTRIAL SCRUBBERS & ABATEMENT -->
+  <div class="med-product-section" id="tab-scrubbers">
+    <div class="section-inner">
+    <div class="semi-img-ph" style="height:220px;margin-bottom:24px">[ Point-of-Use Scrubber Beside a Process Tool or Pump Area ]</div>
+    <h2 class="semi-tab-h2">Industrial Scrubbers &amp; Abatement</h2>
+    <p class="semi-tab-intro">Process exhaust from etch, CVD, diffusion and implant tools needs treatment matched to the gases it carries. Our point-of-use and central scrubbers use dry, wet, thermal, plasma and catalytic methods, so each exhaust stream is treated in the way that suits its chemistry, flow rate and the utilities available on site.</p>
+    <div class="med-highlight-grid">
+      <div class="med-highlight-item">
+        <h4>The Abatement Method Follows the Gas</h4>
+        <p>Flammable gases such as silane and hydrogen, perfluorinated gases such as CF&#8324;, NF&#8323; and SF&#8326;, and corrosive gases such as chlorine and HF each need a different treatment. We recommend the method for each tool and confirm the expected removal efficiency for your gases, up to 99%*, during the abatement review.</p>
+      </div>
+      <div class="med-highlight-item">
+        <h4>The Tool Stays Protected During Maintenance</h4>
+        <p>On dry scrubbers, a backup absorber and automatic bypass keep the tool protected while media is changed. On thermal-wet units, chambers and spray systems open quickly, and routine cleaning typically takes about one hour. PLC interlocks monitor inlet pressure, temperature and water level throughout.</p>
+      </div>
+    </div>
+    <div class="semi-stat-strip">
+      <div class="semi-stat-grid">
+        <div><div class="semi-stat-num">Up to 99%*</div><div class="semi-stat-desc">Removal efficiency, depending on gas and method</div></div>
+        <div><div class="semi-stat-num">5</div><div class="semi-stat-desc">Abatement methods in one range</div></div>
+        <div><div class="semi-stat-num">About 1&nbsp;h</div><div class="semi-stat-desc">Typical cleaning time on thermal-wet units</div></div>
+        <div><div class="semi-stat-num">Zero</div><div class="semi-stat-desc">Water use and wastewater with dry-type scrubbers</div></div>
+      </div>
+      <p class="semi-stat-fine">*From partner test data for selected gases and configurations. The figure for your gas and flow is confirmed during the abatement review.</p>
+    </div>
+    <p class="semi-tab-capability">The range includes compact dry scrubbers for implant, etch and CVD tools, thermal-wet and plasma-wet systems for flammable and perfluorinated gases, catalytic units for low-flow lines, and central towers for facility exhaust. Design and service for waste gas treatment are ISO 9001 certified, and selected models have been assessed to SEMI S2. All units have PLC and touchscreen control, with communication options for your monitoring system.</p>
+    <div class="semi-gallery">
+      <div class="semi-gallery-img">[ Dry Scrubber ]</div>
+      <div class="semi-gallery-img">[ Thermal-Wet Unit ]</div>
+      <div class="semi-gallery-img">[ Central Scrubber Tower ]</div>
+    </div>
+    <div class="semi-acc-single" style="margin-top:24px">
+      <div class="med-acc-item">
+        <button class="med-acc-trigger" onclick="toggleMedAcc(this)">Point-of-Use Scrubbers <span class="med-acc-arrow">&#9662;</span></button>
+        <div class="med-acc-body"><p class="semi-acc-p">Installed beside the process tool or gas cabinet, point-of-use scrubbers treat exhaust at its source. Dry scrubbers use chemical absorbents for implant, etch and CVD gases, with no water supply and no wastewater. Thermal-wet units burn flammable gases and then wash the by-products. Plasma-wet units break down perfluorinated gases at high temperature, with an energy-saving mode that follows signals from the main tool. Catalytic units treat low-flow lines at lower heating temperatures. Up to four independent inlets let different exhaust lines connect to one unit.</p></div>
+      </div>
+      <div class="med-acc-item">
+        <button class="med-acc-trigger" onclick="toggleMedAcc(this)">Central Scrubbers and Emergency Backup <span class="med-acc-arrow">&#9662;</span></button>
+        <div class="med-acc-body"><p class="semi-acc-p">Central scrubber towers treat facility exhaust streams carrying gases such as nitrogen oxides, SO&#8322;, HCl or ammonia, using wet stages, dry stages or both. For gas rooms and chemical stores, an emergency scrubber is kept on standby for accidental release and is interlocked with the gas detectors. Movable scrubbers provide temporary backup during maintenance or tool moves, so exhaust treatment continues while permanent equipment is offline.</p></div>
+      </div>
+      <div class="med-acc-item">
+        <button class="med-acc-trigger" onclick="toggleMedAcc(this)">Absorbent Media and Second-Source Supply <span class="med-acc-arrow">&#9662;</span></button>
+        <div class="med-acc-body"><p class="semi-acc-p">Scrubber performance depends on the media inside. Our absorbent media is formulated from active metal oxides for acid gases, flammable gases, VOCs and nitrogen oxides, and binds them as stable solid compounds. For sites with scrubbers already installed, the media can also be supplied as a second source, subject to a compatibility check with your scrubber model and gases. On-site service and remote support are available for changeouts and troubleshooting.</p></div>
+      </div>
+      <p style="margin-top:10px;font-size:13px"><span class="semi-text-link" onclick="showGatedForm('Media Compatibility Check','enquiry')">Already running scrubbers? Ask us for a media compatibility check. &#8594;</span></p>
+    </div>
+    <div class="semi-inline-cta">
+      <div><h3>Which Abatement Method Fits Your Exhaust?</h3><p>Send us your tool list or exhaust data, with the utilities available on site. We will recommend a method and configuration for each line.</p></div>
+      <div style="flex-shrink:0"><button class="btn-primary" onclick="showGatedForm('Request an Abatement Review','enquiry')">Request an Abatement Review</button></div>
+    </div>
+    </div>
+  </div>
+
+  <!-- TAB 4: VACUUM BACKFLOW PROTECTION (lean tab: no gallery, no video) -->
+  <div class="med-product-section" id="tab-vacuum">
+    <div class="section-inner">
+    <h2 class="semi-tab-h2">Vacuum Backflow Protection</h2>
+    <p class="semi-tab-intro">Our quick seal valve protects process chambers at the moment a vacuum pump stops. Installed at the pump inlet, it seals within 0.1&nbsp;s*, while a main valve needs about 2&nbsp;s to close, and is designed to stop backflow gas and particles before they reach the chamber and the wafers inside it.</p>
+    <div class="med-highlight-grid">
+      <div class="med-highlight-item">
+        <h4>Closes Within 0.1&nbsp;s*, Driven by the Pressure Change Itself</h4>
+        <p>When the pump stops, the reverse pressure moves the sealing disc into place, and a built-in vacuum chamber adds force to complete the seal. The valve acts at the instant backflow begins, before the main valve has finished closing.</p>
+      </div>
+      <div class="med-highlight-item">
+        <h4>No Change to Pumping Performance</h4>
+        <p>Partner tests show no measurable change in chamber pump-down time after installation*. A patented design shields the moving parts from process dust, so the valve stays reliable on furnace, etch, implant and PVD lines.</p>
+      </div>
+    </div>
+    <div class="semi-stat-strip">
+      <div class="semi-stat-grid">
+        <div><div class="semi-stat-num">0.1&nbsp;s*</div><div class="semi-stat-desc">Sealing time after the pump stops</div></div>
+        <div><div class="semi-stat-num">2,000+*</div><div class="semi-stat-desc">Units installed in production fabs</div></div>
+        <div><div class="semi-stat-num">ISO &middot; NW</div><div class="semi-stat-desc">Standard flange types, with custom sizes</div></div>
+        <div><div class="semi-stat-num" style="font-size:clamp(15px,1.6vw,20px)">Furnace &middot; Etch &middot; Implant &middot; PVD</div><div class="semi-stat-desc">Process lines in use</div></div>
+      </div>
+      <p class="semi-stat-fine">*Based on partner test data and installation records. Results may vary based on site conditions, equipment status, and operational factors.</p>
+    </div>
+    <div class="semi-seq">
+      <div class="semi-seq-frame"><div class="semi-seq-num">1</div><h4>Normal pumping</h4><p>Quick seal valve open. Process gas flows to the pump.</p></div>
+      <div class="semi-seq-frame"><div class="semi-seq-num">2</div><h4>Pump stops</h4><p>Quick seal valve closes in 0.1&nbsp;s*. Backflow is held at the pump inlet.</p></div>
+      <div class="semi-seq-frame"><div class="semi-seq-num">3</div><h4>Main valve closes</h4><p>About 2&nbsp;s later, the main valve finishes closing. The chamber stays protected.</p></div>
+    </div>
+    <p class="semi-tab-capability">The valve is supplied in standard vacuum flange sizes for dry pump and turbo pump lines, with custom dimensions and an optional heated version for processes that form by-products. More than 2,000 units* are installed in production fabs. It also protects pump bearings and rotors during an emergency stop, which helps the tool return to production sooner.</p>
+    <div class="semi-inline-cta">
+      <div><h3>Which Size Fits Your Pump Line?</h3><p>Tell us your pump model, flange size and process. We will confirm which valve configuration fits your tool, or whether custom dimensions are needed.</p></div>
+      <div style="flex-shrink:0"><button class="btn-primary" onclick="showGatedForm('Request a Fit Check','enquiry')">Request a Fit Check</button></div>
+    </div>
+    </div>
+  </div>
+
+  <!-- PROCESS MATERIALS ON REQUEST (band, not a tab) -->
+  <div class="semi-materials-band" id="materials">
+    <div class="section-inner">
+      <div>
+        <h3>Process Materials on Request</h3>
+        <p>Kromax South Asia also supplies selected electronic specialty gases and formulated wet chemicals, including a photoresist stripper for positive and negative resists. Send us the product, grade and quantity, and we will confirm availability, packaging and documentation.</p>
+      </div>
+      <button class="btn-outline" onclick="showGatedForm('Ask About a Material','enquiry')">Ask About a Material</button>
+    </div>
+  </div>
+
+  <div class="med-also-section section">
+    <div class="section-inner">
+      <div class="sec-label" style="color:rgba(255,255,255,0.5);margin-bottom:8px">Also Relevant To</div>
+      <h2 class="sec-title" style="color:var(--white);margin-bottom:14px">Frequently Evaluated Together</h2>
+      <p style="color:rgba(255,255,255,0.72);font-size:15px;line-height:1.8;max-width:680px;margin-bottom:28px">Gas and chemical systems work beside the process tools they serve. These solution areas are often planned in the same project and installed in the same cleanroom.</p>
+      <div class="semi-also-cards">
+      <div class="semi-also-card" onclick="showPage('semi-fab')">
+        <h3>Fabrication &amp; Inspection Equipment</h3>
+        <p>Wafer inspection, horizontal furnace and bonding systems that depend on stable gas delivery, clean exhaust and controlled wet processes to maintain yield.</p>
+        <div class="semi-also-card-link">Learn More &#8594;</div>
+      </div>
+      <div class="semi-also-card" onclick="showPage('semi-heating')">
+        <h3>Industrial Heating Solutions</h3>
+        <p>Custom heating jackets for gas lines, pump forelines and exhaust piping, keeping process by-products from condensing before they reach the scrubber.</p>
+        <div class="semi-also-card-link">Learn More &#8594;</div>
+      </div>
+      </div>
+      <div class="semi-cross-sell">
+        <h3>Gas Delivery and Abatement, Planned from One Gas List</h3>
+        <p>The gases your tools use decide both the delivery system and the abatement method. When gas cabinets, distribution and scrubbers are specified from the same gas list by one team, the two sides match from the first drawing, and your project has one point of contact.</p>
+        <button class="btn-primary" onclick="showPage('contact')">Talk to Our Team &#8594;</button>
+      </div>
+      <p class="semi-parts-xlink"><span onclick="showPage('semi-parts')">Parts and consumables for this equipment &#8594;</span></p>
+    </div>
+  </div>
+  <div class="med-cta-strip">
+    <h2>Which Part of Your Gas or Chemical System Are You Reviewing?</h2>
+    <p>It can be one wet bench, a full gas system or an exhaust treatment review. We look at your process first and recommend only the equipment that fits it. The first discussion is technical, with no obligation.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:10px">
+      <button class="btn-primary" onclick="showPage('contact')">Get in Touch &#8594;</button>
+      <button class="btn-outline-white" onclick="showPage('semi');setTimeout(function(){document.getElementById('semi-resources').scrollIntoView({behavior:'smooth'})},350)">Download Brochures</button>
     </div>
   </div>
   <footer>
@@ -3616,28 +3920,196 @@ function showMedTab(page, sectionId) {
   </footer>
 </div>
 
-<!-- ════════════════ PARTS, MAINTENANCE & CONSUMABLES (STUB) -->
+<!-- ════════════════ PARTS, MAINTENANCE & CONSUMABLES -->
 <div id="page-semi-parts" class="page">
-  <div class="med-sub-hero" style="background:linear-gradient(135deg,var(--dark-navy) 0%,#112065 100%)">
-    <div class="med-sub-hero-overlay" style="background:none"></div>
+  <div class="med-sub-hero" style="background:url('images/unsplash/photo-1585435557343-3b092031a831-w1400.jpg') center/cover no-repeat">
+    <div class="med-sub-hero-overlay"></div>
     <div class="med-sub-hero-content">
       <div class="breadcrumb" onclick="showPage('semi')">&#8592; Semiconductor &amp; Industrial Solutions</div>
+      <div style="font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.55);font-family:'Syne',sans-serif;margin-bottom:14px">Parts, Maintenance &amp; Consumables</div>
+      <h1 style="font-family:'Montserrat',sans-serif;font-size:clamp(26px,3.6vw,50px);font-weight:800;color:var(--white);line-height:1.1;letter-spacing:-0.025em;margin-bottom:18px;max-width:760px">Seals, Spares and Repairs That Keep Production Running</h1>
+      <p style="color:rgba(255,255,255,0.75);font-size:15.5px;line-height:1.85;max-width:640px;margin-bottom:26px">Kromax South Asia supplies seals, vacuum and gas line fittings, made-to-drawing parts and cleanroom lighting to semiconductor fabs, OSATs and industrial plants in Singapore and Malaysia. Where the choice of material or fitting matters, we review your tool and process conditions with you before we quote. We also handle reorders and circuit board repairs. For a part that is obsolete or hard to find, send us the details and we will check whether we can source it.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn-primary" onclick="openPartsEnquiry('')">Send a Parts Enquiry</button>
+        <button class="btn-outline-white" onclick="document.getElementById('parts-range').scrollIntoView({behavior:'smooth'})">Browse Categories &#8595;</button>
+      </div>
     </div>
   </div>
-  <div class="semi-stub">
-    <div style="font-size:12px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--kblue);font-family:'Montserrat',sans-serif;margin-bottom:14px">Coming Soon</div>
-    <h1 class="sec-title" style="font-size:clamp(22px,2.6vw,36px);margin-bottom:12px">Parts, Maintenance &amp; Consumables</h1>
-    <p style="font-size:15px;color:var(--gray);line-height:1.85;max-width:560px;margin-bottom:24px">Genuine parts and consumables across all Semiconductor &amp; Industrial product lines &mdash; with responsive reorder support and short lead times. Contact us for availability, compatibility and pricing.</p>
-    <div class="semi-stub-list">
-      <div class="semi-stub-list-item"><h4>Sealing Solutions</h4><p>O-rings, gaskets and seals in PTFE, Kalrez and Viton for semiconductor process environments</p></div>
-      <div class="semi-stub-list-item"><h4>Custom Fabrication Materials</h4><p>Precision-machined components in process-compatible grades (PEEK, PTFE, Al, SS316L)</p></div>
-      <div class="semi-stub-list-item"><h4>Fittings &amp; Cleanroom Components</h4><p>VCR, Swagelok and ISO-KF fittings, valves and cleanroom-compatible flow components</p></div>
-      <div class="semi-stub-list-item"><h4>Circuit Board Diagnostics &amp; Repair</h4><p>PCB inspection, component-level fault diagnosis and board repair services</p></div>
+
+  <!-- S3: WHAT WE SUPPLY -->
+  <div class="section" id="parts-range" style="background:var(--white)">
+    <div class="section-inner">
+      <h2 class="sec-title">What We Supply</h2>
+      <p style="font-size:15px;color:var(--gray);line-height:1.8;margin-bottom:6px">Open a category to see the product types. Each category has its own Enquire button.</p>
+      <p style="font-size:13.5px;margin-bottom:22px"><span class="semi-text-link" onclick="document.getElementById('other-parts').scrollIntoView({behavior:'smooth'})">Need a different part? Ask us. &#8594;</span></p>
+      <div class="parts-chips-wrap">
+        <div class="parts-chips">
+          <button class="parts-chip" onclick="partsJump('pg-1')">O-Rings &amp; Seals</button>
+          <button class="parts-chip" onclick="partsJump('pg-2')">Fittings &amp; Vacuum</button>
+          <button class="parts-chip" onclick="partsJump('pg-3')">UHP Gas Hardware</button>
+          <button class="parts-chip" onclick="partsJump('pg-4')">Custom Fabrication</button>
+          <button class="parts-chip" onclick="partsJump('pg-5')">Handling Pads</button>
+          <button class="parts-chip" onclick="partsJump('pg-6')">Yellow LED Tubes</button>
+          <button class="parts-chip" onclick="partsJump('pg-7')">Board Repair</button>
+          <button class="parts-chip" onclick="partsJump('pg-8')">Automation</button>
+          <button class="parts-chip parts-chip-other" onclick="document.getElementById('other-parts').scrollIntoView({behavior:'smooth'})">Other Parts</button>
+        </div>
+      </div>
+
+      <div class="semi-acc-single parts-acc">
+        <div class="parts-band-label">Parts &amp; Consumables</div>
+
+        <div class="med-acc-item open" id="pg-1">
+          <button class="med-acc-trigger" onclick="toggleMedAcc(this)"><span><span class="parts-acc-title">O-Rings &amp; Sealing Solutions</span><span class="parts-acc-sum">O-rings and custom seals for vacuum, plasma and wet chemical service.</span></span><span class="med-acc-arrow">&#9662;</span></button>
+          <div class="med-acc-body">
+            <p class="semi-acc-p">We supply standard sizes and seals made to order. Give us the chemistry, temperature and cleanliness level, and we will recommend a compound, confirmed with our seal partner before we quote.</p>
+            <div class="parts-list-label">Materials and seal types</div>
+            <div class="med-app-pills" style="margin-top:8px"><span class="med-app-pill">FFKM</span><span class="med-app-pill">FKM</span><span class="med-app-pill">Silicone (VMQ)</span><span class="med-app-pill">Fluorosilicone (FVMQ)</span><span class="med-app-pill">EPDM</span><span class="med-app-pill">NBR</span><span class="med-app-pill">PTFE</span><span class="med-app-pill">Encapsulated O-rings</span><span class="med-app-pill">Other compounds on request</span></div>
+            <p class="parts-used">Used in: plasma and chamber service (FFKM); pumps, valves, wet process and utility lines (other compounds).</p>
+            <button class="med-acc-enquire" onclick="openPartsEnquiry('O-Rings &amp; Sealing Solutions')">Enquire</button>
+          </div>
+        </div>
+
+        <div class="med-acc-item" id="pg-2">
+          <button class="med-acc-trigger" onclick="toggleMedAcc(this)"><span><span class="parts-acc-title">Fittings, Valves &amp; Vacuum Components</span><span class="parts-acc-sum">Flanges, valves, bellows and chambers for vacuum and process lines.</span></span><span class="med-acc-arrow">&#9662;</span></button>
+          <div class="med-acc-body">
+            <p class="semi-acc-p">Components for foreline, chamber and exhaust connections, in the common vacuum flange standards. Order a single replacement or a larger quantity for a new line.</p>
+            <div class="parts-list-label">Product types</div>
+            <div class="med-app-pills" style="margin-top:8px"><span class="med-app-pill">Flanges and components (CF, ISO, KF/NW)</span><span class="med-app-pill">Gate, angle and slit valves</span><span class="med-app-pill">Bellows and flexible hoses</span><span class="med-app-pill">Adaptors</span><span class="med-app-pill">Weld fittings</span><span class="med-app-pill">Vacuum chambers</span></div>
+            <p class="parts-used">Used in: process chambers, pump forelines, load locks and exhaust connections.</p>
+            <button class="med-acc-enquire" onclick="openPartsEnquiry('Fittings, Valves &amp; Vacuum Components')">Enquire</button>
+          </div>
+        </div>
+
+        <div class="med-acc-item" id="pg-3">
+          <button class="med-acc-trigger" onclick="toggleMedAcc(this)"><span><span class="parts-acc-title">UHP Gas Delivery Hardware</span><span class="parts-acc-sum">Ultra-high-purity tube, fittings, valves and regulators.</span></span><span class="med-acc-arrow">&#9662;</span></button>
+          <div class="med-acc-body">
+            <p class="semi-acc-p">This hardware serves specialty gas delivery lines. Wetted surfaces are electropolished. Surface test reports to the SEMI F60 method and material traceability records are available on request.</p>
+            <div class="parts-list-label">Product types</div>
+            <div class="med-app-pills" style="margin-top:8px"><span class="med-app-pill">316L stainless steel tube</span><span class="med-app-pill">Metal face seal fittings</span><span class="med-app-pill">Micro-weld fittings</span><span class="med-app-pill">Diaphragm valves</span><span class="med-app-pill">Bellows-sealed valves</span><span class="med-app-pill">Pressure regulators</span></div>
+            <p class="parts-used">Used in: gas cabinets, valve manifold boxes and tool hook-up lines.</p>
+            <p class="parts-related"><span class="semi-text-link" onclick="showPage('semi-gas')">Related: Gas, Chemical &amp; Wet Process Solutions &#8594;</span></p>
+            <button class="med-acc-enquire" onclick="openPartsEnquiry('UHP Gas Delivery Hardware')">Enquire</button>
+          </div>
+        </div>
+
+        <div class="med-acc-item" id="pg-4">
+          <button class="med-acc-trigger" onclick="toggleMedAcc(this)"><span><span class="parts-acc-title">Custom Fabrication</span><span class="parts-acc-sum">Machine parts, jigs and fixtures made to your drawing or sample.</span></span><span class="med-acc-arrow">&#9662;</span></button>
+          <div class="med-acc-body">
+            <p class="semi-acc-p">Send a drawing, a sample or a new requirement, and we will have the part made to match. This suits worn components, spares with long lead times and discontinued parts.</p>
+            <div class="parts-list-label">Materials</div>
+            <div class="med-app-pills" style="margin-top:8px"><span class="med-app-pill">Stainless steel</span><span class="med-app-pill">Aluminium</span><span class="med-app-pill">Polyimide</span><span class="med-app-pill">PEEK</span><span class="med-app-pill">PTFE</span><span class="med-app-pill">PP</span><span class="med-app-pill">Quartz</span><span class="med-app-pill">Ceramics</span><span class="med-app-pill">Graphite</span></div>
+            <p class="parts-used">Used in: wafer handling fixtures, test jigs and tool-specific replacement parts.</p>
+            <button class="med-acc-enquire" onclick="openPartsEnquiry('Custom Fabrication')">Enquire</button>
+          </div>
+        </div>
+
+        <div class="med-acc-item" id="pg-5">
+          <button class="med-acc-trigger" onclick="toggleMedAcc(this)"><span><span class="parts-acc-title">Wafer &amp; Substrate Handling Pads</span><span class="parts-acc-sum">Dry adhesive non-slip pads for robot end effectors.</span></span><span class="med-acc-arrow">&#9662;</span></button>
+          <div class="med-acc-body">
+            <p class="semi-acc-p">These pads hold wafers and glass firmly during transfer and are designed to release cleanly without marking the backside. The material is PFAS-free and works in atmospheric and vacuum processes up to 260&nbsp;&deg;C*. An ESD version and custom shapes are available.</p>
+            <p class="parts-fine">*Maximum continuous operating temperature based on manufacturer data. Suitability depends on your process conditions.</p>
+            <div class="parts-list-label">Substrates handled</div>
+            <div class="med-app-pills" style="margin-top:8px"><span class="med-app-pill">Silicon wafers</span><span class="med-app-pill">SiC and sapphire wafers</span><span class="med-app-pill">Glass wafers</span><span class="med-app-pill">Thin and warped wafers</span><span class="med-app-pill">Ring-framed wafers</span><span class="med-app-pill">Display glass</span><span class="med-app-pill">PV cells</span></div>
+            <p class="parts-used">Used in: wafer transfer robots, aligners and substrate handling stages in semiconductor and flat panel display lines.</p>
+            <button class="med-acc-enquire" onclick="openPartsEnquiry('Wafer &amp; Substrate Handling Pads')">Enquire</button>
+          </div>
+        </div>
+
+        <div class="med-acc-item" id="pg-6">
+          <button class="med-acc-trigger" onclick="toggleMedAcc(this)"><span><span class="parts-acc-title">Cleanroom Yellow LED Tubes</span><span class="parts-acc-sum">Yellow LED tubes for existing cleanroom fixtures.</span></span><span class="med-acc-arrow">&#9662;</span></button>
+          <div class="med-acc-body">
+            <p class="semi-acc-p">Made for lithography bays and other areas where photoresist is handled. The tubes are designed to filter out the short wavelengths that expose photoresist. They fit existing G13 (T8) fixtures and draw less power than the fluorescent tubes they replace, with a rated life of up to 50,000 hours*.</p>
+            <p class="parts-fine">*Rated life and power comparison based on manufacturer specifications.</p>
+            <p class="parts-used">Used in: photolithography bays, yellow rooms and other photosensitive process areas.</p>
+            <p class="parts-related"><span class="semi-text-link" onclick="showPage('semi-energy')">Related: Energy Management &amp; Sustainability &#8594;</span></p>
+            <button class="med-acc-enquire" onclick="openPartsEnquiry('Cleanroom Yellow LED Tubes')">Enquire</button>
+          </div>
+        </div>
+
+        <div class="parts-band-label" style="margin-top:28px">Maintenance &amp; Engineering Support</div>
+
+        <div class="med-acc-item" id="pg-7">
+          <button class="med-acc-trigger" onclick="toggleMedAcc(this)"><span><span class="parts-acc-title">Circuit Board (PCB) Diagnostics &amp; Repair</span><span class="parts-acc-sum">Component-level repair for ATE, prober, handler and equipment control boards.</span></span><span class="med-acc-arrow">&#9662;</span></button>
+          <div class="med-acc-body">
+            <p class="semi-acc-p">We take in ATE, prober, handler and equipment control boards for diagnosis and repair, including boards with no schematics available. Our ISO 9001 certified repair partner works at component level and tests each board before it returns to you. Describe the board type and the fault symptoms, and we will confirm what can be repaired.</p>
+            <div class="parts-list-label">Also repaired</div>
+            <div class="med-app-pills" style="margin-top:8px"><span class="med-app-pill">Power supplies</span><span class="med-app-pill">AC servo drivers</span><span class="med-app-pill">Industrial PC CPU boards</span><span class="med-app-pill">HMI touch panels</span><span class="med-app-pill">I/O and vision boards</span><span class="med-app-pill">Meters (repair only)</span></div>
+            <p class="parts-used">Used in: wafer test and final test floors, and general factory equipment maintenance.</p>
+            <button class="med-acc-enquire" onclick="openPartsEnquiry('Circuit Board (PCB) Diagnostics &amp; Repair')">Enquire</button>
+          </div>
+        </div>
+
+        <div class="med-acc-item" id="pg-8">
+          <button class="med-acc-trigger" onclick="toggleMedAcc(this)"><span><span class="parts-acc-title">Equipment Automation &amp; Connectivity</span><span class="parts-acc-sum">SECS/GEM programs, data acquisition and protocol converters.</span></span><span class="med-acc-arrow">&#9662;</span></button>
+          <div class="med-acc-body">
+            <p class="semi-acc-p">We connect equipment to factory systems. The work covers equipment automation programs and drivers for PLC-based tools, data collection that feeds SPC, APC and IoT platforms, and converters that let mixed equipment exchange data.</p>
+            <div class="parts-list-label">Protocols and data formats</div>
+            <div class="med-app-pills" style="margin-top:8px"><span class="med-app-pill">SECS/GEM</span><span class="med-app-pill">JSON</span><span class="med-app-pill">Modbus</span><span class="med-app-pill">PC-Link</span><span class="med-app-pill">FINS/UDP</span></div>
+            <p class="parts-used">Used in: tool-to-host integration and factory data collection projects.</p>
+            <button class="med-acc-enquire" onclick="openPartsEnquiry('Equipment Automation &amp; Connectivity')">Enquire</button>
+          </div>
+        </div>
+      </div>
     </div>
-    <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
-      <button class="btn-primary" onclick="showGatedForm('Parts, Maintenance &amp; Consumables &mdash; Product Enquiry')">Enquire About This Portfolio &#8594;</button>
-      <button class="btn-outline" onclick="showPage('semi')">&#8592; Back to Semiconductor &amp; Industrial</button>
+  </div>
+
+  <!-- S4: WHY SOURCE THROUGH KSA -->
+  <div class="med-adv-section section" style="background:var(--offwhite)">
+    <div class="section-inner">
+      <div class="sec-label">Key Advantages</div>
+      <h2 class="sec-title">Why Source Through Kromax South Asia?</h2>
+      <div class="med-adv-grid" style="margin-top:28px">
+        <div class="med-adv-card" style="background:var(--white)">
+          <div class="med-adv-icon">1</div>
+          <h3>Matched to Your Process</h3>
+          <p>Material choice has a large effect on how long a part lasts. We review your process conditions with you, then explain which material we recommend and why.</p>
+        </div>
+        <div class="med-adv-card" style="background:var(--white)">
+          <div class="med-adv-icon">2</div>
+          <h3>Made to Drawing or Sample</h3>
+          <p>Our team reviews your drawing or sample, confirms material and dimensions with you, and has the part made in metals, engineering plastics, quartz or ceramics.</p>
+        </div>
+        <div class="med-adv-card" style="background:var(--white)">
+          <div class="med-adv-icon">3</div>
+          <h3>One Account Team for All Categories</h3>
+          <p>Seals, vacuum fittings, gas line hardware, board repair and cleanroom lighting are handled by one account team. One enquiry can cover several categories.</p>
+        </div>
+        <div class="med-adv-card" style="background:var(--white)">
+          <div class="med-adv-icon">4</div>
+          <h3>Support After Delivery</h3>
+          <p>After delivery, our field service team can advise on fitting and replacement intervals, on-site or remotely.</p>
+        </div>
+      </div>
     </div>
+  </div>
+
+  <!-- S5: ALSO RELEVANT TO (5 cards) -->
+  <div class="med-also-section section">
+    <div class="section-inner">
+      <div class="sec-label" style="color:rgba(255,255,255,0.5);margin-bottom:8px">Also Relevant To</div>
+      <h2 class="sec-title" style="color:var(--white);margin-bottom:14px">Frequently Evaluated Together</h2>
+      <p style="color:rgba(255,255,255,0.72);font-size:15px;line-height:1.8;max-width:680px;margin-bottom:28px">These solution areas cover the equipment and systems the parts go into.</p>
+      <div class="semi-also-cards five">
+        <div class="semi-also-card" onclick="showPage('semi-energy')"><h3>Energy Management &amp; Sustainability</h3><p>AI chiller optimisation, intelligent solar and power efficiency solutions for facilities working toward energy targets.</p><div class="semi-also-card-link">Learn More &#8594;</div></div>
+        <div class="semi-also-card" onclick="showPage('semi-predictive')"><h3>Predictive Equipment Health &amp; Monitoring</h3><p>Real-time sensing that shows when a pump, motor or tool needs maintenance.</p><div class="semi-also-card-link">Learn More &#8594;</div></div>
+        <div class="semi-also-card" onclick="showPage('semi-heating')"><h3>Industrial Heating Solutions</h3><p>Custom heating jackets, tapes and temperature control for process piping, gas lines and equipment.</p><div class="semi-also-card-link">Learn More &#8594;</div></div>
+        <div class="semi-also-card" onclick="showPage('semi-fab')"><h3>Fabrication &amp; Inspection Equipment</h3><p>Wafer surface inspection, horizontal furnace systems, and wafer bonding and de-bonding.</p><div class="semi-also-card-link">Learn More &#8594;</div></div>
+        <div class="semi-also-card" onclick="showPage('semi-gas')"><h3>Gas, Chemical &amp; Wet Process Solutions</h3><p>Chemical concentration analysis, specialty gas equipment, scrubbers and process chemical supply.</p><div class="semi-also-card-link">Learn More &#8594;</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- S6: CLOSING BLOCK -->
+  <div class="med-cta-strip" id="other-parts">
+    <div style="font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.5);font-family:'Syne',sans-serif;margin-bottom:12px;position:relative">Other Parts &amp; Sourcing</div>
+    <h2>Ask Us for Any Part, Listed Here or Not</h2>
+    <p>Send us the part number, a drawing or a photo. Our team will check across our partner network and reply with the options we can offer. If you have a shutdown or maintenance date, tell us, and we will let you know what can arrive in time.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:10px;position:relative">
+      <button class="btn-primary" onclick="openPartsEnquiry('Other Parts')">Send a Parts Enquiry</button>
+      <button class="btn-outline-white" onclick="showPage('contact')">Get in Touch &#8594;</button>
+    </div>
+    <p style="font-size:13px;margin:18px auto 0;position:relative">Equipment down? <span class="semi-text-link" style="color:var(--kyellow)" onclick="openWhatsApp()">Call or WhatsApp us</span>.</p>
   </div>
   <footer>
     <div class="footer-grid">
@@ -6391,9 +6863,9 @@ function showMedTab(page, sectionId) {
       <div id="gatedModal" onclick="if(event.target===this)closeGated()" style="display:none;position:fixed;inset:0;background:rgba(11,26,62,0.85);z-index:9000;align-items:center;justify-content:center;backdrop-filter:blur(6px)">
         <div style="background:white;border-radius:18px;padding:44px;max-width:520px;width:90%;position:relative;box-shadow:0 24px 64px rgba(0,0,0,0.3)">
           <button onclick="closeGated()" style="position:absolute;top:16px;right:16px;background:none;border:none;font-size:20px;cursor:pointer;color:var(--gray);line-height:1">✕</button>
-          <div style="font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--kblue);font-family:'Montserrat',sans-serif;margin-bottom:8px">Gated Download</div>
+          <div style="font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--kblue);font-family:'Montserrat',sans-serif;margin-bottom:8px" id="gatedLabel">Gated Download</div>
           <h3 style="font-family:'Montserrat',sans-serif;font-size:20px;font-weight:800;color:var(--dark-navy);margin-bottom:6px" id="gatedTitle">Download Resource</h3>
-          <p style="font-size:13.5px;color:var(--gray);margin-bottom:24px">Please complete the form below. Your download link will be sent to your email.</p>
+          <p style="font-size:13.5px;color:var(--gray);margin-bottom:24px" id="gatedIntro">Please complete the form below. Your download link will be sent to your email.</p>
           <div class="frow" style="margin-bottom:14px">
             <div class="fg" style="margin-bottom:0"><label>First Name *</label><input type="text" placeholder="Alex" required></div>
             <div class="fg" style="margin-bottom:0"><label>Last Name *</label><input type="text" placeholder="Tan" required></div>
@@ -6407,8 +6879,60 @@ function showMedTab(page, sectionId) {
           <div class="fg"><label>Country</label>
             <select><option>Singapore</option><option>Malaysia</option><option>India</option><option>Indonesia</option><option>Thailand</option><option>Other</option></select>
           </div>
+          <div id="gatedEnquiryExtra" style="display:none">
+            <div class="fg"><label>Tell us about your process</label><textarea rows="3"></textarea></div>
+            <div class="fg"><label>Attach a File (PDF or XLSX, max 10 MB)</label><input type="file" accept=".pdf,.xlsx"></div>
+          </div>
           <button id="gatedBtn" onclick="submitGated(this)" style="width:100%;background:var(--kblue);color:white;padding:13px;border-radius:9px;font-weight:700;font-size:14px;cursor:pointer;border:none;font-family:'Montserrat',sans-serif;margin-top:6px">Get Access →</button>
-          <p style="font-size:11px;color:var(--gray);margin-top:10px;text-align:center">By submitting, you agree to receive relevant communications from Kromax South Asia. We respect your privacy.</p>
+          <p style="font-size:11px;color:var(--gray);margin-top:10px;text-align:center" id="gatedFine">By submitting, you agree to receive relevant communications from Kromax South Asia. We respect your privacy.</p>
+        </div>
+      </div>
+
+      <div id="partsModal" onclick="if(event.target===this)closePartsEnquiry()" style="display:none;position:fixed;inset:0;background:rgba(11,26,62,0.85);z-index:9000;align-items:center;justify-content:center;backdrop-filter:blur(6px)">
+        <div style="background:white;border-radius:18px;padding:40px;max-width:560px;width:92%;max-height:90vh;overflow-y:auto;position:relative;box-shadow:0 24px 64px rgba(0,0,0,0.3)">
+          <button onclick="closePartsEnquiry()" style="position:absolute;top:16px;right:16px;background:none;border:none;font-size:20px;cursor:pointer;color:var(--gray);line-height:1">✕</button>
+          <div id="partsFormBody">
+            <div style="font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--kblue);font-family:'Montserrat',sans-serif;margin-bottom:8px">Parts, Maintenance &amp; Consumables</div>
+            <h3 style="font-family:'Montserrat',sans-serif;font-size:20px;font-weight:800;color:var(--dark-navy);margin-bottom:6px">Parts Enquiry</h3>
+            <p style="font-size:13.5px;color:var(--gray);margin-bottom:22px">Describe the part you need. Full details help us reply faster.</p>
+            <div class="fg"><label>Full Name *</label><input type="text" required></div>
+            <div class="frow">
+              <div class="fg"><label>Email *</label><input type="email" required></div>
+              <div class="fg"><label>Company Name *</label><input type="text" required></div>
+            </div>
+            <div class="frow">
+              <div class="fg"><label>Country</label><select><option>Singapore</option><option>Malaysia</option><option>Indonesia</option><option>Other</option></select></div>
+              <div class="fg"><label>Phone or WhatsApp (optional)</label><input type="tel"></div>
+            </div>
+            <div class="fg"><label>Category</label>
+              <select id="partsCategory">
+                <option value="">Select a category</option>
+                <option>O-Rings &amp; Sealing Solutions</option>
+                <option>Fittings, Valves &amp; Vacuum Components</option>
+                <option>UHP Gas Delivery Hardware</option>
+                <option>Custom Fabrication</option>
+                <option>Wafer &amp; Substrate Handling Pads</option>
+                <option>Cleanroom Yellow LED Tubes</option>
+                <option>Circuit Board (PCB) Diagnostics &amp; Repair</option>
+                <option>Equipment Automation &amp; Connectivity</option>
+                <option>Other Parts</option>
+              </select>
+            </div>
+            <div class="fg"><label>Part Details *</label><textarea id="partsDetails" rows="3" placeholder="Material, size, OEM part number, the tool or process it is used on, or simply a description."></textarea></div>
+            <div class="fg"><label>Attach a Drawing or Photo (optional)</label><input type="file" accept=".pdf,.jpg,.jpeg,.png,.dwg,.step,.stp"></div>
+            <div class="frow">
+              <div class="fg"><label>Quantity (optional)</label><input type="text"></div>
+              <div class="fg"><label>Needed By (optional)</label><input type="date"></div>
+            </div>
+            <label class="parts-urgent"><input type="checkbox" id="partsUrgent"> Our equipment is down now</label>
+            <button onclick="submitPartsEnquiry(this)" style="width:100%;background:var(--kblue);color:white;padding:13px;border-radius:9px;font-weight:700;font-size:14px;cursor:pointer;border:none;font-family:'Montserrat',sans-serif;margin-top:6px">Send Enquiry</button>
+          </div>
+          <div id="partsFormDone" style="display:none;text-align:center;padding:20px 0">
+            <div style="font-size:34px;color:#1a6b32;margin-bottom:10px">✓</div>
+            <p style="font-size:15px;color:var(--dark-navy);line-height:1.7;margin-bottom:10px">Thank you. We have received your enquiry and will reply by email.</p>
+            <p id="partsUrgentLine" style="display:none;font-size:14px;color:var(--gray);line-height:1.7;margin-bottom:16px">If your equipment is down, please also <span class="semi-text-link" onclick="openWhatsApp()">call or WhatsApp us</span>.</p>
+            <button class="btn-outline" onclick="closePartsEnquiry()">Close</button>
+          </div>
         </div>
       </div>
 
@@ -6916,6 +7440,8 @@ document.addEventListener('keydown', function(e) {
   var checkout = document.getElementById('checkoutModal');
   var search = document.getElementById('searchOverlay');
   if (gated && gated.style.display === 'flex') closeGated();
+  var parts = document.getElementById('partsModal');
+  if (parts && parts.style.display === 'flex') closePartsEnquiry();
   if (checkout && checkout.style.display === 'flex') closeCheckout();
   if (search && search.style.display === 'flex') toggleSearch();
   document.querySelectorAll('.ph-modal-overlay.open').forEach(function(m) { m.classList.remove('open'); });
@@ -7030,7 +7556,43 @@ function filterSemiRes(cat, btn) {
 
 function toggleMedAcc(el) {
   var item = el.closest('.med-acc-item');
+  // Inside .semi-acc-single, opening one group closes the others
+  var group = item.closest('.semi-acc-single');
+  if (group && !item.classList.contains('open')) {
+    group.querySelectorAll('.med-acc-item.open').forEach(function(o){ o.classList.remove('open'); });
+  }
   item.classList.toggle('open');
+}
+
+// ── Parts enquiry modal (page-semi-parts) ──
+function openPartsEnquiry(cat) {
+  var m = document.getElementById('partsModal');
+  document.getElementById('partsFormBody').style.display = '';
+  document.getElementById('partsFormDone').style.display = 'none';
+  var sel = document.getElementById('partsCategory');
+  var tmp = document.createElement('textarea'); tmp.innerHTML = cat || ''; sel.value = tmp.value;
+  m.style.display = 'flex';
+}
+function closePartsEnquiry() { document.getElementById('partsModal').style.display = 'none'; }
+function submitPartsEnquiry(btn) {
+  var ok = _validateRequired(btn);
+  var det = document.getElementById('partsDetails');
+  var detOk = det.value.trim() !== '';
+  det.style.borderColor = detOk ? '' : '#c0392b';
+  if (!ok || !detOk) return;
+  btn.textContent = 'Sending...'; btn.disabled = true;
+  setTimeout(function() {
+    document.getElementById('partsUrgentLine').style.display = document.getElementById('partsUrgent').checked ? '' : 'none';
+    document.getElementById('partsFormBody').style.display = 'none';
+    document.getElementById('partsFormDone').style.display = '';
+    btn.textContent = 'Send Enquiry'; btn.disabled = false;
+  }, 900);
+}
+function partsJump(id) {
+  var item = document.getElementById(id);
+  if (!item) return;
+  if (!item.classList.contains('open')) toggleMedAcc(item.querySelector('.med-acc-trigger'));
+  item.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
 // Highlight empty/invalid required fields inside the button's modal card; true if all pass
@@ -7044,18 +7606,31 @@ function _validateRequired(btn) {
   return ok;
 }
 
-function showGatedForm(title) {
+var _gatedMode = 'download';
+var _GATED_COPY = {
+  download: { label:'Gated Download', intro:'Please complete the form below. Your download link will be sent to your email.', btn:'Get Access \u2192', sending:'Sending download link...', done:'Download link sent to your email!', fine:'By submitting, you agree to receive relevant communications from Kromax South Asia. We respect your privacy.' },
+  enquiry:  { label:'Enquiry', intro:'Tell us about your process. We will follow up within 1 business day.', btn:'Send Request', sending:'Sending...', done:'Thank you. We will follow up within 1 business day.', fine:'Your details are used only to answer this enquiry. They may be shared with our manufacturing partner where a technical evaluation is needed.' }
+};
+function showGatedForm(title, mode) {
+  _gatedMode = _GATED_COPY[mode] ? mode : 'download';
+  var c = _GATED_COPY[_gatedMode];
   document.getElementById('gatedTitle').textContent = title;
+  document.getElementById('gatedLabel').textContent = c.label;
+  document.getElementById('gatedIntro').textContent = c.intro;
+  document.getElementById('gatedFine').textContent = c.fine;
+  document.getElementById('gatedBtn').textContent = c.btn;
+  document.getElementById('gatedEnquiryExtra').style.display = _gatedMode === 'enquiry' ? '' : 'none';
   var m = document.getElementById('gatedModal');
   m.style.display = 'flex';
 }
 function closeGated() { document.getElementById('gatedModal').style.display = 'none'; }
 function submitGated(btn) {
   if (!_validateRequired(btn)) return;
-  btn.textContent = 'Sending download link...'; btn.disabled = true; btn.style.background = '#1a6b32';
+  var c = _GATED_COPY[_gatedMode];
+  btn.textContent = c.sending; btn.disabled = true; btn.style.background = '#1a6b32';
   setTimeout(function() {
-    btn.textContent = 'Download link sent to your email!';
-    setTimeout(function() { closeGated(); btn.textContent = 'Get Access →'; btn.style.background = ''; btn.disabled = false; }, 2000);
+    btn.textContent = c.done;
+    setTimeout(function() { closeGated(); btn.textContent = c.btn; btn.style.background = ''; btn.disabled = false; }, 2000);
   }, 1200);
 }
 
