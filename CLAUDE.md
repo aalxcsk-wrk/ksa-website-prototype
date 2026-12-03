@@ -54,7 +54,7 @@ The decks are `.xlsx` files. There is no `openpyxl`, so parse them with stdlib `
   - `medTabClick(el, sectionId)` switches tabs.
   - `showMedTab(page, sectionId)` opens a page at a given tab. The landing-page keyword cards use it.
 - **Accordions:** `.med-acc-item > .med-acc-trigger + .med-acc-body`, toggled by `toggleMedAcc(el)`. Wrap a group in `.semi-acc-single` to allow only one open at a time.
-- **Blocks:** `.med-highlight-grid/.med-highlight-item`, `.semi-stat-strip/.semi-stat-grid/.semi-stat-fine`, `.semi-inline-cta`, `.semi-gallery` (placeholders), `.semi-img-ph` (image placeholder), `.semi-also-cards` (`.five` for 5 cards), `.semi-cross-sell`, `.med-cta-strip`, `.semi-seq` (3-step diagram), `.semi-scope-grid`.
+- **Blocks:** `.med-highlight-grid/.med-highlight-item`, `.semi-stat-strip/.semi-stat-grid/.semi-stat-fine`, `.semi-inline-cta`, `.semi-gallery` (placeholders), `.semi-img-ph` (image placeholder), `.semi-also-cards` (`.five` for 5 cards), `.semi-cross-sell`, `.med-cta-strip`, `.semi-seq` (3-step diagram), `.semi-scope-grid`, `.semi-video-ph` (16:9 video placeholder with play button; first used in the Energy page Intelligent Solar tab, before the site-assessment CTA; developer swaps in a lazy-loaded embed).
 - **Text classes:** `.semi-tab-h2`, `.semi-tab-intro`, `.semi-tab-capability`, `.semi-acc-p`, `.semi-text-link`.
   - Don't put a `max-width` on text blocks inside sections. Narrow paragraphs read as "cut off" to the owner. Hero paragraphs are the exception.
 - **Gated modal:** `showGatedForm(title, mode)` has 3 modes:

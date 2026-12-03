@@ -1831,6 +1831,11 @@
   .semi-seq-num { width:26px; height:26px; border-radius:50%; background:var(--kblue); color:var(--white); font-family:'Montserrat',sans-serif; font-weight:800; font-size:12px; display:flex; align-items:center; justify-content:center; margin-bottom:10px; }
   .semi-seq-frame h4 { font-family:'Montserrat',sans-serif; font-size:13px; font-weight:800; color:var(--dark-navy); margin-bottom:4px; }
   .semi-seq-frame p { font-size:12.5px; color:var(--gray); line-height:1.6; margin:0; }
+  .semi-video-ph { position:relative; aspect-ratio:16/9; max-height:520px; width:100%; margin-top:28px; border-radius:12px; overflow:hidden; background:linear-gradient(135deg,var(--dark-navy) 0%,#123a7a 100%); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px; }
+  .semi-video-ph::before { content:''; position:absolute; inset:0; background:radial-gradient(ellipse at 50% 45%,rgba(245,208,0,0.10) 0%,transparent 60%); pointer-events:none; }
+  .semi-video-play { position:relative; width:76px; height:76px; border-radius:50%; background:var(--kyellow); box-shadow:0 10px 30px rgba(0,0,0,0.35); }
+  .semi-video-play::after { content:''; position:absolute; left:31px; top:24px; border-style:solid; border-width:14px 0 14px 22px; border-color:transparent transparent transparent var(--dark-navy); }
+  .semi-video-cap { position:relative; font-family:'Montserrat',sans-serif; font-size:13px; font-weight:700; letter-spacing:0.04em; color:rgba(255,255,255,0.78); }
   .semi-scope-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
   .semi-scope-grid .med-adv-card h3 { font-size:15px; }
   .semi-materials-band { background:var(--kblue-50); border-top:1px solid var(--kblue-light); border-bottom:1px solid var(--kblue-light); padding:40px 56px; }
@@ -3042,6 +3047,12 @@ function showMedTab(page, sectionId) {
       <div class="semi-gallery-img">[ SmartFlower — Open Tracking ]</div>
       <div class="semi-gallery-img">[ SmartFlower on Commercial Campus ]</div>
       <div class="semi-gallery-img">[ SmartFlower — Installation Detail ]</div>
+    </div>
+    <!-- VIDEO PLACEHOLDER (developer): replace with the SmartFlower product video. Thumbnail + play button, no autoplay,
+         load the iframe only on click (lazy). Keep the 16:9 frame. -->
+    <div class="semi-video-ph" role="img" aria-label="SmartFlower product video placeholder">
+      <div class="semi-video-play" aria-hidden="true"></div>
+      <div class="semi-video-cap">SmartFlower in Action &middot; Video coming soon</div>
     </div>
     <div class="semi-inline-cta">
       <div><h3>Make Sustainability Visible</h3><p>SmartFlower is as much a statement as it is a solar system. Speak to our team about site suitability, ROI projection and installation — we provide a free site assessment for qualified enquiries.</p></div>
