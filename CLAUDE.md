@@ -110,7 +110,7 @@ The decks are `.xlsx` files. There is no `openpyxl`, so parse them with stdlib `
   - Never name a partner company unless the deck explicitly allows it.
 - **Images:** industrial or semiconductor only. No medical imagery on Semiconductor pages.
   - Photo `photo-1585435557343-...` is pills. Use it only on the Pharmaceutical tiles.
-  - Gas hero: stainless process lines with valve actuators (`photo-1620203853151-...`). Parts hero: stainless fittings, regulator and valve bodies (`photo-1642797735471-...`). The landing Parts card still uses the old piping photo (`photo-1513828583688-...`).
+  - Gas hero: stainless process lines with valve actuators (`photo-1620203853151-...`). Parts hero: stainless fittings, regulator and valve bodies (`photo-1642797735471-...`). The landing Parts card uses the same fittings photo (w600).
 
 ## Git notes
 
